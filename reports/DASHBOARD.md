@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-11-29T03:36:44+00:00`
+Updated `2026-11-29T07:07:23+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-11-29T03:36:44+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 7300 |
+| Ticks run | 7301 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v187)
+## Learned weights (v188)
 
-_refit on 2261 observations (2124 shadow, 137 real), 630 winners (28% base rate)_
+_refit on 2282 observations (2145 shadow, 137 real), 639 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| liq_quality | +0.134 |
-| turnover | +0.131 |
-| txn_depth | +0.119 |
-| momentum_accel | +0.056 |
-| buy_pressure | +0.055 |
-| not_vertical | -0.042 |
-| dip_in_uptrend | +0.036 |
-| fdv_sanity | +0.028 |
-| buzz | +0.022 |
-| socials | +0.021 |
-| age_sweet | +0.011 |
-| paid_boost | +0.004 |
+| liq_quality | +0.137 |
+| turnover | +0.128 |
+| txn_depth | +0.121 |
+| buy_pressure | +0.059 |
+| momentum_accel | +0.054 |
+| not_vertical | -0.043 |
+| dip_in_uptrend | +0.035 |
+| fdv_sanity | +0.029 |
+| buzz | +0.026 |
+| socials | +0.023 |
+| age_sweet | +0.010 |
+| paid_boost | +0.003 |
 
 ## Last run log
 ```
-tick #7300  equity $315.19  cash $315.19  open 0
+tick #7301  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  120 raw candidates across 5 chains, 156 headlines/posts
-  5 passed gates | rejected: liquidity too thin x55, no h1 volume x30, already discovered x14, too old x10, unknown age x5
-  top: MoonBoy 0.59 | MoonDoge 0.47 | SIS 0.47 | STEADY 0.38 | BITGOIN 0.29
-  tick bar 0.59 (top 10% of 5, floor 0.45)
+  92 raw candidates across 5 chains, 156 headlines/posts
+  7 passed gates | rejected: liquidity too thin x56, no h1 volume x18, too old x8, already discovered x3
+  top: MoonBoy 0.70 | PEPIUS 0.69 | STEADY 0.56 | EIDOS 0.48 | MemeGuys 0.47
+  tick bar 0.70 (top 10% of 7, floor 0.45)
   no entries this tick
-  shadow: tracking 24, closed 0 this tick (0 would have won)
+  shadow: tracking 27, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
