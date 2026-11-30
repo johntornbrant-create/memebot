@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-11-30T02:14:53+00:00`
+Updated `2026-11-30T02:30:07+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-11-30T02:14:53+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 7623 |
+| Ticks run | 7624 |
 
 ## Open positions
 
@@ -64,14 +64,14 @@ _refit on 2289 observations (2152 shadow, 137 real), 639 winners (28% base rate)
 
 ## Last run log
 ```
-tick #7623  equity $315.19  cash $315.19  open 0
+tick #7624  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  100 raw candidates across 3 chains, 156 headlines/posts
-  10 passed gates | rejected: liquidity too thin x53, no h1 volume x21, too old x12, already discovered x4
-  top: AIRPOD 0.72 | Commotitty 0.61 | MoonJak 0.56 | STEADY 0.47 | Fortnite2 0.45
-  tick bar 0.72 (top 10% of 10, floor 0.45)
+  113 raw candidates across 4 chains, 156 headlines/posts
+  8 passed gates | rejected: liquidity too thin x72, no h1 volume x22, too old x6, already discovered x3, too new (bot war) x1
+  top: GROKTIMUS 0.76 | AIRPOD 0.75 | Commotitty 0.60 | STEADY 0.55 | MoonBoy 0.54
+  tick bar 0.74 (top 10% of 8, floor 0.45)
   no entries this tick
-  shadow: tracking 19, closed 10 this tick (5 would have won)
+  shadow: tracking 22, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
