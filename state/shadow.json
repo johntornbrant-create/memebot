@@ -1,31 +1,4 @@
 {
- "solana:FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF": {
-  "t0": "2026-11-29T10:31:07+00:00",
-  "symbol": "\u51cc\u9f99",
-  "chain": "solana",
-  "address": "FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF",
-  "price0": 0.0001334,
-  "liq0": 25569.12,
-  "features": {
-   "liq_quality": 0.3769,
-   "turnover": 0.2579,
-   "buy_pressure": 0.3625,
-   "momentum_accel": 1.0,
-   "not_vertical": 0.5813,
-   "age_sweet": 0.5271,
-   "socials": 0.45,
-   "fdv_sanity": 0.9951,
-   "txn_depth": 0.2523,
-   "dip_in_uptrend": 0.5,
-   "buzz": 0.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.4158,
-  "taken": false,
-  "peak": 0.29610194902548725,
-  "trough": -0.9534557721139431,
-  "last": 6.393e-06
- },
  "bsc:0x715bf9f70EaAD2Df07Ae9f45E4c9806AA2cb7777": {
   "t0": "2026-11-29T12:57:34+00:00",
   "symbol": "MOODENG",
@@ -51,7 +24,7 @@
   "taken": false,
   "peak": 0.009345794392523255,
   "trough": -0.7731431382193803,
-  "last": 6.087e-05
+  "last": 5.697e-05
  },
  "bsc:0xF57e0d59B90A91D54235A220290748c422732FA7": {
   "t0": "2026-11-29T20:24:42+00:00",
@@ -105,7 +78,7 @@
   "taken": false,
   "peak": 2.9261904761904765,
   "trough": -0.11369047619047623,
-  "last": 0.0004216
+  "last": 0.0005086
  },
  "ethereum:0x635f21C6C466385bEE041235294d0fF25F072d92": {
   "t0": "2026-11-29T20:24:42+00:00",
@@ -213,7 +186,7 @@
   "taken": false,
   "peak": 0.17221999197109605,
   "trough": -0.9943596949016459,
-  "last": 1.405e-06
+  "last": 1.406e-06
  },
  "solana:4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump": {
   "t0": "2026-11-30T02:14:52+00:00",
@@ -239,8 +212,8 @@
   "score": 0.3177,
   "taken": false,
   "peak": 0.01446280991735538,
-  "trough": -0.46528925619834716,
-  "last": 0.0001442
+  "trough": -0.4714876033057852,
+  "last": 0.0001279
  },
  "ethereum:0xC4d39bEa69fE8d9Ff0EdC1dD54635cD418eC3E3e": {
   "t0": "2026-11-30T02:30:06+00:00",
@@ -292,9 +265,9 @@
   },
   "score": 0.5431,
   "taken": false,
-  "peak": 0.12698412698412698,
+  "peak": 0.13521457965902406,
   "trough": 0.0,
-  "last": 0.01894
+  "last": 0.01931
  },
  "solana:2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK": {
   "t0": "2026-11-30T02:30:06+00:00",
@@ -320,8 +293,8 @@
   "score": 0.4376,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.9527445315724309,
-  "last": 1.149e-05
+  "trough": -0.9553858852661989,
+  "last": 1.081e-05
  },
  "bsc:0x09f7ECD5a310831666ac1d6d915E8EdEE536559b": {
   "t0": "2026-11-30T07:55:46+00:00",
@@ -348,7 +321,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.9314580675095696,
-  "last": 0.006767
+  "last": 0.007496
  },
  "solana:569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump": {
   "t0": "2026-11-30T08:07:31+00:00",
@@ -373,9 +346,9 @@
   },
   "score": 0.42,
   "taken": false,
-  "peak": 0.21508140531276765,
+  "peak": 0.27763496143958855,
   "trough": -0.05655526992287929,
-  "last": 0.001341
+  "last": 0.001491
  },
  "solana:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw": {
   "t0": "2026-11-30T08:07:31+00:00",
@@ -402,7 +375,7 @@
   "taken": false,
   "peak": 0.09295612009237875,
   "trough": -0.06553117782909934,
-  "last": 0.0007277
+  "last": 0.0007002
  },
  "solana:MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump": {
   "t0": "2026-11-30T08:07:31+00:00",
@@ -429,7 +402,7 @@
   "taken": false,
   "peak": 0.6685393258426966,
   "trough": -0.10486891385767783,
-  "last": 0.0003052
+  "last": 0.0003103
  },
  "bsc:0xc2B12DBF427729233F290FE3552A48Daf3D14C77": {
   "t0": "2026-11-30T09:19:35+00:00",
@@ -454,8 +427,35 @@
   },
   "score": 0.8862,
   "taken": false,
-  "peak": 0.8817733990147785,
+  "peak": 1.1613300492610836,
   "trough": 0.0,
-  "last": 0.001448
+  "last": 0.001755
+ },
+ "base:0x5Da60cdaE40716c15707f0587B53967c8D6E20d9": {
+  "t0": "2026-11-30T10:31:35+00:00",
+  "symbol": "NPR",
+  "chain": "base",
+  "address": "0x5Da60cdaE40716c15707f0587B53967c8D6E20d9",
+  "price0": 1.56e-06,
+  "liq0": 138429.44,
+  "features": {
+   "liq_quality": 0.998,
+   "turnover": 0.072,
+   "buy_pressure": 0.5561,
+   "momentum_accel": 1.0,
+   "not_vertical": 0.922,
+   "age_sweet": 0.0504,
+   "socials": 0.0,
+   "fdv_sanity": 1.0,
+   "txn_depth": 0.9019,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.5,
+   "paid_boost": 0.0
+  },
+  "score": 0.7068,
+  "taken": false,
+  "peak": 0.0,
+  "trough": 0.0,
+  "last": 1.56e-06
  }
 }
