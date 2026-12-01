@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-11-30T13:45:56+00:00`
+Updated `2026-12-01T01:48:43+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-11-30T13:45:56+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 7857 |
+| Ticks run | 7858 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v190)
+## Learned weights (v191)
 
-_refit on 2304 observations (2167 shadow, 137 real), 646 winners (28% base rate)_
+_refit on 2316 observations (2179 shadow, 137 real), 651 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| liq_quality | +0.137 |
+| liq_quality | +0.136 |
 | turnover | +0.128 |
-| txn_depth | +0.121 |
-| buy_pressure | +0.058 |
-| momentum_accel | +0.052 |
-| not_vertical | -0.047 |
-| dip_in_uptrend | +0.036 |
-| fdv_sanity | +0.028 |
-| buzz | +0.023 |
-| socials | +0.022 |
-| age_sweet | +0.015 |
-| paid_boost | +0.005 |
+| txn_depth | +0.120 |
+| buy_pressure | +0.061 |
+| momentum_accel | +0.050 |
+| not_vertical | -0.048 |
+| fdv_sanity | +0.032 |
+| dip_in_uptrend | +0.031 |
+| buzz | +0.020 |
+| socials | +0.016 |
+| paid_boost | +0.015 |
+| age_sweet | +0.013 |
 
 ## Last run log
 ```
-tick #7857  equity $315.19  cash $315.19  open 0
+tick #7858  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  104 raw candidates across 6 chains, 156 headlines/posts
-  1 passed gates | rejected: liquidity too thin x56, no h1 volume x27, too old x10, unknown age x7, sell pressure x1
-  top: SUMI 0.46
-  tick bar 0.46 (top 10% of 1, floor 0.45)
+  72 raw candidates across 6 chains, 157 headlines/posts
+  4 passed gates | rejected: liquidity too thin x35, no h1 volume x27, too old x5, unknown age x1
+  top: FI 0.74 | LMSM 0.45 | GROKTIMUS 0.37 | INFINITE 0.37
+  tick bar 0.72 (top 10% of 4, floor 0.45)
   no entries this tick
-  shadow: tracking 18, closed 1 this tick (0 would have won)
+  shadow: tracking 18, closed 3 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
