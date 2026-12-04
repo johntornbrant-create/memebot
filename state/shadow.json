@@ -1,58 +1,4 @@
 {
- "solana:qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump": {
-  "t0": "2026-12-03T18:01:07+00:00",
-  "symbol": "QMEOW",
-  "chain": "solana",
-  "address": "qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump",
-  "price0": 0.0002237,
-  "liq0": 32372.57,
-  "features": {
-   "liq_quality": 0.4805,
-   "turnover": 0.7299,
-   "buy_pressure": 1.0,
-   "momentum_accel": 0.0,
-   "not_vertical": 1.0,
-   "age_sweet": 0.5998,
-   "socials": 0.65,
-   "fdv_sanity": 0.9575,
-   "txn_depth": 0.2987,
-   "dip_in_uptrend": 0.0,
-   "buzz": 1.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.5432,
-  "taken": false,
-  "peak": 0.04380867232901209,
-  "trough": -0.9942914617791685,
-  "last": 1.277e-06
- },
- "solana:5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG": {
-  "t0": "2026-12-03T18:01:07+00:00",
-  "symbol": "LMEOW",
-  "chain": "solana",
-  "address": "5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG",
-  "price0": 8.855e-05,
-  "liq0": 26843.51,
-  "features": {
-   "liq_quality": 0.3973,
-   "turnover": 0.4613,
-   "buy_pressure": 0.4129,
-   "momentum_accel": 0.0,
-   "not_vertical": 1.0,
-   "age_sweet": 0.8881,
-   "socials": 0.45,
-   "fdv_sanity": 1.0,
-   "txn_depth": 0.4674,
-   "dip_in_uptrend": 0.0,
-   "buzz": 0.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.347,
-  "taken": false,
-  "peak": 0.0,
-  "trough": -0.8003387916431395,
-  "last": 2.351e-05
- },
  "solana:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": {
   "t0": "2026-12-04T07:46:41+00:00",
   "symbol": "SQI",
@@ -77,8 +23,8 @@
   "score": 0.6313,
   "taken": false,
   "peak": 0.03222398309561547,
-  "trough": -0.34865293185419977,
-  "last": 0.0001233
+  "trough": -0.5742208135235076,
+  "last": 8.06e-05
  },
  "solana:4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -104,8 +50,8 @@
   "score": 0.6205,
   "taken": false,
   "peak": 0.15738375063873278,
-  "trough": -0.9992687787429739,
-  "last": 1.448e-06
+  "trough": -0.999300459887583,
+  "last": 1.369e-06
  },
  "solana:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -132,7 +78,7 @@
   "taken": false,
   "peak": 0.9534932439509793,
   "trough": 0.0,
-  "last": 0.0001548
+  "last": 0.0001165
  },
  "solana:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -157,9 +103,9 @@
   },
   "score": 0.3066,
   "taken": false,
-  "peak": 0.5173913043478262,
+  "peak": 2.7157190635451505,
   "trough": -0.23311036789297668,
-  "last": 0.0004452
+  "last": 0.001111
  },
  "bsc:0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d": {
   "t0": "2026-12-04T13:36:38+00:00",
@@ -185,8 +131,8 @@
   "score": 0.7245,
   "taken": false,
   "peak": 0.1822503961965134,
-  "trough": 0.0,
-  "last": 0.08206
+  "trough": -0.948408010373145,
+  "last": 0.003581
  },
  "solana:FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump": {
   "t0": "2026-12-04T13:36:38+00:00",
@@ -212,8 +158,8 @@
   "score": 0.402,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.12454873646209386,
-  "last": 9.7e-05
+  "trough": -0.6288808664259928,
+  "last": 4.112e-05
  },
  "solana:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
   "t0": "2026-12-04T13:36:38+00:00",
@@ -239,7 +185,61 @@
   "score": 0.2903,
   "taken": false,
   "peak": 0.05527185340943208,
+  "trough": -0.24872334034244514,
+  "last": 0.0002501
+ },
+ "solana:J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump": {
+  "t0": "2026-12-04T18:22:55+00:00",
+  "symbol": "POINTLESS",
+  "chain": "solana",
+  "address": "J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump",
+  "price0": 0.0001758,
+  "liq0": 27506.48,
+  "features": {
+   "liq_quality": 0.4078,
+   "turnover": 0.881,
+   "buy_pressure": 0.8614,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.6182,
+   "socials": 0.65,
+   "fdv_sanity": 0.9691,
+   "txn_depth": 0.3173,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.5418,
+  "taken": false,
+  "peak": 0.14448236632536982,
   "trough": 0.0,
-  "last": 0.0003513
+  "last": 0.0002012
+ },
+ "solana:DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump": {
+  "t0": "2026-12-04T18:22:55+00:00",
+  "symbol": "DAMIEN",
+  "chain": "solana",
+  "address": "DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump",
+  "price0": 0.0001666,
+  "liq0": 26720.27,
+  "features": {
+   "liq_quality": 0.3954,
+   "turnover": 0.2084,
+   "buy_pressure": 0.0997,
+   "momentum_accel": 1.0,
+   "not_vertical": 0.0,
+   "age_sweet": 0.1606,
+   "socials": 1.0,
+   "fdv_sanity": 0.9726,
+   "txn_depth": 0.6469,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.532,
+  "taken": false,
+  "peak": 0.0,
+  "trough": -0.044417767106842865,
+  "last": 0.0001592
  }
 }
