@@ -51,7 +51,7 @@
   "taken": false,
   "peak": 1.522206303724928,
   "trough": -0.5629656160458453,
-  "last": 8.724e-05
+  "last": 8.249e-05
  },
  "arbitrum:0xc4966164e7bed7849535159589aA9F95cEC341ea": {
   "t0": "2026-12-03T12:10:46+00:00",
@@ -76,9 +76,9 @@
   },
   "score": 0.7846,
   "taken": false,
-  "peak": 3.1646357974546433,
+  "peak": 3.167343623070674,
   "trough": 0.0,
-  "last": 0.01538
+  "last": 0.01539
  },
  "solana:EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump": {
   "t0": "2026-12-03T12:10:46+00:00",
@@ -159,7 +159,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.8003387916431395,
-  "last": 1.897e-05
+  "last": 2.382e-05
  },
  "solana:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -186,7 +186,7 @@
   "taken": false,
   "peak": 0.03222398309561547,
   "trough": -0.19387216059165346,
-  "last": 0.0001702
+  "last": 0.0001684
  },
  "solana:4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -213,7 +213,7 @@
   "taken": false,
   "peak": 0.15738375063873278,
   "trough": -0.9992687787429739,
-  "last": 1.56e-06
+  "last": 1.599e-06
  },
  "solana:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -240,7 +240,7 @@
   "taken": false,
   "peak": 1.0058657169791556,
   "trough": 0.0,
-  "last": 0.0001753
+  "last": 0.0001645
  },
  "solana:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -267,6 +267,33 @@
   "taken": false,
   "peak": 1.2130434782608694,
   "trough": -0.23311036789297668,
-  "last": 0.0006617
+  "last": 0.0005295
+ },
+ "bsc:0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d": {
+  "t0": "2026-12-04T10:38:26+00:00",
+  "symbol": "NaiWa",
+  "chain": "bsc",
+  "address": "0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d",
+  "price0": 0.1286,
+  "liq0": 363472.78,
+  "features": {
+   "liq_quality": 0.7833,
+   "turnover": 0.4315,
+   "buy_pressure": 1.0,
+   "momentum_accel": 0.0,
+   "not_vertical": 0.9009,
+   "age_sweet": 0.7515,
+   "socials": 0.35,
+   "fdv_sanity": 0.3246,
+   "txn_depth": 0.9249,
+   "dip_in_uptrend": 1.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.6943,
+  "taken": false,
+  "peak": 0.1632970451010889,
+  "trough": 0.0,
+  "last": 0.1496
  }
 }
