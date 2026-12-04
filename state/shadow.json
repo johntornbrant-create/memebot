@@ -1,31 +1,4 @@
 {
- "solana:BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump": {
-  "t0": "2026-12-03T11:10:48+00:00",
-  "symbol": "S-CLAUDIA",
-  "chain": "solana",
-  "address": "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
-  "price0": 0.001625,
-  "liq0": 91041.78,
-  "features": {
-   "liq_quality": 0.9252,
-   "turnover": 0.4331,
-   "buy_pressure": 0.7581,
-   "momentum_accel": 0.0,
-   "not_vertical": 1.0,
-   "age_sweet": 0.9174,
-   "socials": 1.0,
-   "fdv_sanity": 0.7143,
-   "txn_depth": 0.0,
-   "dip_in_uptrend": 0.0,
-   "buzz": 0.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.4264,
-  "taken": false,
-  "peak": 0.26892307692307704,
-  "trough": -0.9988264615384616,
-  "last": 1.907e-06
- },
  "solana:6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3": {
   "t0": "2026-12-03T12:10:46+00:00",
   "symbol": "QI",
@@ -51,7 +24,7 @@
   "taken": false,
   "peak": 1.522206303724928,
   "trough": -0.5629656160458453,
-  "last": 7.281e-05
+  "last": 7.222e-05
  },
  "arbitrum:0xc4966164e7bed7849535159589aA9F95cEC341ea": {
   "t0": "2026-12-03T12:10:46+00:00",
@@ -159,7 +132,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.8003387916431395,
-  "last": 2.117e-05
+  "last": 2.095e-05
  },
  "solana:9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -186,7 +159,7 @@
   "taken": false,
   "peak": 0.03222398309561547,
   "trough": -0.19387216059165346,
-  "last": 0.0001722
+  "last": 0.0001734
  },
  "solana:4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -213,7 +186,7 @@
   "taken": false,
   "peak": 0.15738375063873278,
   "trough": -0.9992687787429739,
-  "last": 1.567e-06
+  "last": 1.676e-06
  },
  "solana:9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -240,7 +213,7 @@
   "taken": false,
   "peak": 1.047763695401697,
   "trough": 0.0,
-  "last": 0.0001955
+  "last": 0.0001727
  },
  "solana:4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump": {
   "t0": "2026-12-04T07:46:41+00:00",
@@ -267,7 +240,7 @@
   "taken": false,
   "peak": 1.2130434782608694,
   "trough": -0.23311036789297668,
-  "last": 0.0005038
+  "last": 0.0005491
  },
  "bsc:0xE2Be178cB9bCA7582Ea2b65EEe1f7fb49962926d": {
   "t0": "2026-12-04T10:38:26+00:00",
@@ -294,6 +267,6 @@
   "taken": false,
   "peak": 0.4066874027993781,
   "trough": 0.0,
-  "last": 0.1548
+  "last": 0.1446
  }
 }
