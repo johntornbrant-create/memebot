@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-05T02:32:30+00:00`
+Updated `2026-12-05T07:27:24+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-05T02:32:30+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 8892 |
+| Ticks run | 8893 |
 
 ## Open positions
 
@@ -43,7 +43,7 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v195)
+## Learned weights (v196)
 
 _refit on 2389 observations (2252 shadow, 137 real), 676 winners (28% base rate)_
 
@@ -64,14 +64,14 @@ _refit on 2389 observations (2252 shadow, 137 real), 676 winners (28% base rate)
 
 ## Last run log
 ```
-tick #8892  equity $315.19  cash $315.19  open 0
+tick #8893  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  121 raw candidates across 5 chains, 158 headlines/posts
-  5 passed gates | rejected: liquidity too thin x88, no h1 volume x14, too old x13, too new (bot war) x1
-  top: Jesus 0.72 | P=NP 0.52 | QI 0.37 | P=NIS 0.29 | Suzy 0.26
-  tick bar 0.70 (top 10% of 5, floor 0.45)
+  70 raw candidates across 4 chains, 157 headlines/posts
+  1 passed gates | rejected: liquidity too thin x56, no h1 volume x11, too old x1, already discovered x1
+  top: QBTC 0.38
+  tick bar 0.45 (top 10% of 1, floor 0.45)
   no entries this tick
-  shadow: tracking 19, closed 0 this tick (0 would have won)
+  shadow: tracking 20, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
