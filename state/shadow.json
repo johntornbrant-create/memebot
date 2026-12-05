@@ -51,7 +51,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.6431407942238268,
-  "last": 5.297e-05
+  "last": 5.056e-05
  },
  "solana:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump": {
   "t0": "2026-12-04T13:36:38+00:00",
@@ -78,7 +78,7 @@
   "taken": false,
   "peak": 0.05527185340943208,
   "trough": -0.46139981976569544,
-  "last": 0.0002132
+  "last": 0.0002192
  },
  "solana:J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump": {
   "t0": "2026-12-04T18:22:55+00:00",
@@ -159,7 +159,7 @@
   "taken": false,
   "peak": 1.693593314763231,
   "trough": -0.14856081708449387,
-  "last": 0.0004756
+  "last": 0.0004433
  },
  "bsc:0x0e6DdC488eC8F739DC32291E7cdD8Fe511227777": {
   "t0": "2026-12-04T20:42:12+00:00",
@@ -186,7 +186,7 @@
   "taken": false,
   "peak": 0.1554369579719812,
   "trough": -0.6437625083388927,
-  "last": 0.0001258
+  "last": 0.0001106
  },
  "solana:9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump": {
   "t0": "2026-12-04T21:05:59+00:00",
@@ -240,7 +240,7 @@
   "taken": false,
   "peak": 0.17350956130483675,
   "trough": -0.24746906636670418,
-  "last": 0.002926
+  "last": 0.002915
  },
  "solana:63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump": {
   "t0": "2026-12-04T21:17:59+00:00",
@@ -293,8 +293,8 @@
   "score": 0.3154,
   "taken": false,
   "peak": 0.21083550913838112,
-  "trough": -0.9919125326370757,
-  "last": 1.239e-06
+  "trough": -0.9919973890339425,
+  "last": 1.226e-06
  },
  "bsc:0xEeE0E365c1EC0c4195Ab4D135B17239E58E1240a": {
   "t0": "2026-12-04T22:30:04+00:00",
@@ -402,7 +402,7 @@
   "taken": false,
   "peak": 0.9138987423411802,
   "trough": -0.29845211222186396,
-  "last": 0.001136
+  "last": 0.001061
  },
  "solana:HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump": {
   "t0": "2026-12-05T07:27:23+00:00",
@@ -429,7 +429,7 @@
   "taken": false,
   "peak": 0.4512588766946417,
   "trough": -0.3816655907036798,
-  "last": 0.0006032
+  "last": 0.0006001
  },
  "base:0xB200000000000000000000B042f57BfAAF59b3a6": {
   "t0": "2026-12-05T09:03:09+00:00",
@@ -456,7 +456,7 @@
   "taken": false,
   "peak": 0.49443757725587134,
   "trough": -0.10815822002472186,
-  "last": 0.0001679
+  "last": 0.0001654
  },
  "ethereum:0xfa8632FA6cEb936F327daf77BC12b9aAF08ce1b4": {
   "t0": "2026-12-05T09:03:09+00:00",
@@ -484,5 +484,32 @@
   "peak": 0.0,
   "trough": 0.0,
   "last": 0.0001468
+ },
+ "bsc:0x226d679E7891518977D5003674923f3D079F9497": {
+  "t0": "2026-12-05T11:39:09+00:00",
+  "symbol": "NaiWa",
+  "chain": "bsc",
+  "address": "0x226d679E7891518977D5003674923f3D079F9497",
+  "price0": 12.59,
+  "liq0": 747101.44,
+  "features": {
+   "liq_quality": 0.4477,
+   "turnover": 0.407,
+   "buy_pressure": 1.0,
+   "momentum_accel": 0.0,
+   "not_vertical": 0.7131,
+   "age_sweet": 0.754,
+   "socials": 0.35,
+   "fdv_sanity": 0.0,
+   "txn_depth": 0.51,
+   "dip_in_uptrend": 1.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.4665,
+  "taken": false,
+  "peak": 0.0627482128673551,
+  "trough": 0.0,
+  "last": 13.38
  }
 }
