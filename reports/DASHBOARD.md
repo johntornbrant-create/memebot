@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-07T04:05:44+00:00`
+Updated `2026-12-07T07:49:20+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-07T04:05:44+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 9345 |
+| Ticks run | 9346 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v199)
+## Learned weights (v200)
 
-_refit on 2411 observations (2274 shadow, 137 real), 682 winners (28% base rate)_
+_refit on 2423 observations (2286 shadow, 137 real), 685 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.131 |
-| liq_quality | +0.129 |
-| txn_depth | +0.120 |
-| buy_pressure | +0.065 |
-| momentum_accel | +0.062 |
+| turnover | +0.129 |
+| liq_quality | +0.123 |
+| txn_depth | +0.122 |
+| buy_pressure | +0.067 |
+| momentum_accel | +0.064 |
 | not_vertical | -0.046 |
-| dip_in_uptrend | +0.030 |
-| fdv_sanity | +0.026 |
+| dip_in_uptrend | +0.028 |
+| age_sweet | +0.025 |
 | buzz | +0.024 |
-| age_sweet | +0.022 |
-| paid_boost | +0.019 |
-| socials | +0.015 |
+| fdv_sanity | +0.021 |
+| paid_boost | +0.020 |
+| socials | +0.016 |
 
 ## Last run log
 ```
-tick #9345  equity $315.19  cash $315.19  open 0
+tick #9346  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  84 raw candidates across 5 chains, 120 headlines/posts
-  5 passed gates | rejected: liquidity too thin x57, no h1 volume x22
-  top: SCHROD 0.55 | BITCOINER 0.52 | LAURA 0.47 | PumpFrog 0.39 | Jesus 0.30
-  tick bar 0.55 (top 10% of 5, floor 0.45)
+  79 raw candidates across 6 chains, 157 headlines/posts
+  5 passed gates | rejected: liquidity too thin x51, no h1 volume x21, exit-liquidity trap (FDV/liq) x1, sell pressure x1
+  top: SATINU 0.54 | LAURA 0.42 | TERELAC 0.41 | MEME 0.38 | SCHROD 0.32
+  tick bar 0.54 (top 10% of 5, floor 0.45)
   no entries this tick
-  shadow: tracking 22, closed 0 this tick (0 would have won)
+  shadow: tracking 20, closed 5 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
