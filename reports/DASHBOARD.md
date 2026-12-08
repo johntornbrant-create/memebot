@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-08T18:55:04+00:00`
+Updated `2026-12-08T19:07:10+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-08T18:55:04+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 9843 |
+| Ticks run | 9853 |
 
 ## Open positions
 
@@ -64,42 +64,42 @@ _refit on 2431 observations (2294 shadow, 137 real), 688 winners (28% base rate)
 
 ## Last run log
 ```
-  6 passed gates | rejected: liquidity too thin x57, no h1 volume x37, too old x11, already discovered x7
-  top: LIZ 0.81 | MEOWL 0.57 | CLAUDIA 0.51 | URANUS 0.36 | BITCOINER 0.31
-  tick bar 0.67 (top 10% of 6, floor 0.45)
-  no entries this tick
-  shadow: tracking 23, closed 0 this tick (0 would have won)
-    MISSED NI         peak +277296%  (scored 0.21)
-    MISSED GTAX       peak +11365%  (scored 0.25)
-    MISSED e/acc      peak +5180%  (scored 0.58)
-  entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
-done. equity $315.19 (-36.96% since start)
-tick #9834  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 9 min)
-tick #9835  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 8 min)
-tick #9836  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 7 min)
-tick #9837  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 6 min)
-tick #9838  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 5 min)
-tick #9839  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 4 min)
-tick #9840  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 3 min)
-tick #9841  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 2 min)
-tick #9842  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 1 min)
-tick #9843  equity $315.19  cash $315.19  open 0
-  scanning chains + news...
-  100 raw candidates across 4 chains, 120 headlines/posts
   6 passed gates | rejected: liquidity too thin x55, no h1 volume x26, already discovered x7, too old x5, too new (bot war) x1
   top: LIZ 0.81 | CLAUDIA 0.69 | MEOWL 0.57 | URANUS 0.39 | SATINU 0.34
   tick bar 0.67 (top 10% of 6, floor 0.45)
   no entries this tick
   shadow: tracking 24, closed 0 this tick (0 would have won)
+    MISSED NI         peak +277296%  (scored 0.21)
+    MISSED GTAX       peak +11365%  (scored 0.25)
+    MISSED e/acc      peak +5180%  (scored 0.58)
+  entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
+done. equity $315.19 (-36.96% since start)
+tick #9844  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 9 min)
+tick #9845  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 8 min)
+tick #9846  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 7 min)
+tick #9847  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 6 min)
+tick #9848  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 5 min)
+tick #9849  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 4 min)
+tick #9850  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 3 min)
+tick #9851  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 2 min)
+tick #9852  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 1 min)
+tick #9853  equity $315.19  cash $315.19  open 0
+  scanning chains + news...
+  108 raw candidates across 5 chains, 120 headlines/posts
+  7 passed gates | rejected: liquidity too thin x71, no h1 volume x20, already discovered x6, too old x4
+  top: jim 0.71 | LIZ 0.67 | MEOWL 0.56 | CLAUDIA 0.41 | LIZ 0.41
+  tick bar 0.67 (top 10% of 7, floor 0.45)
+  no entries this tick
+  shadow: tracking 26, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
