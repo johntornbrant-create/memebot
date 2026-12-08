@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-08T18:18:49+00:00`
+Updated `2026-12-08T18:31:01+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-08T18:18:49+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 9812 |
+| Ticks run | 9823 |
 
 ## Open positions
 
@@ -64,42 +64,42 @@ _refit on 2431 observations (2294 shadow, 137 real), 688 winners (28% base rate)
 
 ## Last run log
 ```
-  4 passed gates | rejected: liquidity too thin x61, no h1 volume x30, too old x6, already discovered x1
-  top: URANUS 0.48 | BITCOINER 0.35 | SATINU 0.31 | SANTAHAT 0.23
-  tick bar 0.48 (top 10% of 4, floor 0.45)
+  tick bar 0.67 (top 10% of 7, floor 0.45)
   no entries this tick
-  shadow: tracking 20, closed 0 this tick (0 would have won)
+  shadow: tracking 22, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
   entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 done. equity $315.19 (-36.96% since start)
-tick #9803  equity $315.19  cash $315.19  open 0
+tick #9813  equity $315.19  cash $315.19  open 0
+exits-only pass. equity $315.19 (next scan in 10 min)
+tick #9814  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 9 min)
-tick #9804  equity $315.19  cash $315.19  open 0
+tick #9815  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 8 min)
-tick #9805  equity $315.19  cash $315.19  open 0
+tick #9816  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 7 min)
-tick #9806  equity $315.19  cash $315.19  open 0
+tick #9817  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 6 min)
-tick #9807  equity $315.19  cash $315.19  open 0
+tick #9818  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 5 min)
-tick #9808  equity $315.19  cash $315.19  open 0
+tick #9819  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 4 min)
-tick #9809  equity $315.19  cash $315.19  open 0
+tick #9820  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 3 min)
-tick #9810  equity $315.19  cash $315.19  open 0
+tick #9821  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 2 min)
-tick #9811  equity $315.19  cash $315.19  open 0
+tick #9822  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 1 min)
-tick #9812  equity $315.19  cash $315.19  open 0
+tick #9823  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  121 raw candidates across 4 chains, 156 headlines/posts
-  7 passed gates | rejected: liquidity too thin x61, no h1 volume x35, too old x10, already discovered x7, too new (bot war) x1
-  top: MEOWL 0.76 | CLAUDIA 0.68 | URANUS 0.50 | Poppy 0.41 | BITCOINER 0.34
-  tick bar 0.67 (top 10% of 7, floor 0.45)
+  119 raw candidates across 3 chains, 120 headlines/posts
+  8 passed gates | rejected: liquidity too thin x57, no h1 volume x37, too old x10, already discovered x7
+  top: LIZ 0.79 | CLAUDIA 0.64 | MEOWL 0.62 | URANUS 0.51 | Poppy 0.40
+  tick bar 0.67 (top 10% of 8, floor 0.45)
   no entries this tick
-  shadow: tracking 22, closed 0 this tick (0 would have won)
+  shadow: tracking 23, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
