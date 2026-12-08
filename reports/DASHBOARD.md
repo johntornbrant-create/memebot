@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-07T15:07:26+00:00`
+Updated `2026-12-08T01:49:13+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-07T15:07:26+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 9666 |
+| Ticks run | 9667 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v200)
+## Learned weights (v201)
 
-_refit on 2423 observations (2286 shadow, 137 real), 685 winners (28% base rate)_
+_refit on 2431 observations (2294 shadow, 137 real), 688 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.129 |
-| liq_quality | +0.123 |
-| txn_depth | +0.122 |
-| buy_pressure | +0.067 |
+| turnover | +0.130 |
+| liq_quality | +0.129 |
+| txn_depth | +0.119 |
+| buy_pressure | +0.065 |
 | momentum_accel | +0.064 |
-| not_vertical | -0.046 |
-| dip_in_uptrend | +0.028 |
+| not_vertical | -0.049 |
+| dip_in_uptrend | +0.029 |
+| buzz | +0.029 |
 | age_sweet | +0.025 |
-| buzz | +0.024 |
 | fdv_sanity | +0.021 |
-| paid_boost | +0.020 |
-| socials | +0.016 |
+| socials | +0.017 |
+| paid_boost | +0.017 |
 
 ## Last run log
 ```
-tick #9666  equity $315.19  cash $315.19  open 0
+tick #9667  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  78 raw candidates across 6 chains, 157 headlines/posts
-  2 passed gates | rejected: liquidity too thin x47, no h1 volume x15, too old x8, already discovered x4, unknown age x1
-  top: LAURA 0.34 | LOU 0.23
-  tick bar 0.45 (top 10% of 2, floor 0.45)
+  98 raw candidates across 6 chains, 156 headlines/posts
+  8 passed gates | rejected: liquidity too thin x63, no h1 volume x20, too old x5, too new (bot war) x1, already discovered x1
+  top: QTH 0.88 | 喵喵 0.72 | Poppy 0.70 | Squirrel 0.66 | BitJesus 0.53
+  tick bar 0.67 (top 10% of 8, floor 0.45)
   no entries this tick
-  shadow: tracking 24, closed 0 this tick (0 would have won)
+  shadow: tracking 22, closed 8 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
