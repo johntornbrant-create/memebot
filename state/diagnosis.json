@@ -1,16 +1,16 @@
 {
-  "at": "2026-12-10T02:00:35+00:00",
+  "at": "2026-12-10T21:42:11+00:00",
   "n_trades": 137,
-  "n_shadow": 2336,
+  "n_shadow": 2370,
   "actions": [
     "stop set -35% but filling -58% - gapping, not a stop. Reduce size rather than tighten."
   ],
-  "edge_pp": 20.5,
+  "edge_pp": 20.4,
   "stop_intended": -0.35,
   "stop_actual": -0.584,
   "stop_slippage_pp": -23.4,
   "suggest_size_mult": 0.75,
   "capture_of_peak": 0.163,
-  "idle_hours": 543.1,
+  "idle_hours": 562.8,
   "halted": true
 }
