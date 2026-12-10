@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-10T20:11:39+00:00`
+Updated `2026-12-10T22:25:32+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-10T20:11:39+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 10327 |
+| Ticks run | 10328 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v203)
+## Learned weights (v204)
 
-_refit on 2473 observations (2336 shadow, 137 real), 700 winners (28% base rate)_
+_refit on 2507 observations (2370 shadow, 137 real), 712 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.131 |
-| liq_quality | +0.121 |
-| txn_depth | +0.120 |
-| buy_pressure | +0.068 |
-| momentum_accel | +0.060 |
-| not_vertical | -0.049 |
-| dip_in_uptrend | +0.031 |
-| age_sweet | +0.026 |
-| buzz | +0.024 |
-| fdv_sanity | +0.023 |
-| socials | +0.016 |
-| paid_boost | +0.012 |
+| turnover | +0.128 |
+| txn_depth | +0.123 |
+| liq_quality | +0.117 |
+| buy_pressure | +0.071 |
+| momentum_accel | +0.059 |
+| not_vertical | -0.046 |
+| dip_in_uptrend | +0.029 |
+| fdv_sanity | +0.026 |
+| age_sweet | +0.025 |
+| buzz | +0.020 |
+| socials | +0.017 |
+| paid_boost | +0.013 |
 
 ## Last run log
 ```
-tick #10327  equity $315.19  cash $315.19  open 0
+tick #10328  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  82 raw candidates across 5 chains, 157 headlines/posts
-  4 passed gates | rejected: liquidity too thin x51, no h1 volume x15, too old x9, already discovered x2, exit-liquidity trap (FDV/liq) x1
-  top: ABTC 0.66 | QLAUDIA 0.66 | PQC 0.60 | BITPE 0.59
-  tick bar 0.66 (top 10% of 4, floor 0.45)
+  107 raw candidates across 6 chains, 157 headlines/posts
+  4 passed gates | rejected: liquidity too thin x83, no h1 volume x17, too old x2, unknown age x1
+  top: KRAKLA 0.76 | BOX 0.66 | SPACEMOON 0.46 | QLAUDIA 0.39
+  tick bar 0.69 (top 10% of 4, floor 0.45)
   no entries this tick
-  shadow: tracking 14, closed 11 this tick (2 would have won)
+  shadow: tracking 17, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
