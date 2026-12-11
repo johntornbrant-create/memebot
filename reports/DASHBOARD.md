@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-11T10:24:55+00:00`
+Updated `2026-12-11T14:52:36+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-11T10:24:55+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 10646 |
+| Ticks run | 10647 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v204)
+## Learned weights (v205)
 
-_refit on 2507 observations (2370 shadow, 137 real), 712 winners (28% base rate)_
+_refit on 2517 observations (2380 shadow, 137 real), 717 winners (28% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.128 |
-| txn_depth | +0.123 |
-| liq_quality | +0.117 |
-| buy_pressure | +0.071 |
-| momentum_accel | +0.059 |
-| not_vertical | -0.046 |
+| turnover | +0.129 |
+| liq_quality | +0.122 |
+| txn_depth | +0.121 |
+| buy_pressure | +0.072 |
+| momentum_accel | +0.060 |
+| not_vertical | -0.048 |
+| age_sweet | +0.030 |
 | dip_in_uptrend | +0.029 |
-| fdv_sanity | +0.026 |
-| age_sweet | +0.025 |
-| buzz | +0.020 |
-| socials | +0.017 |
-| paid_boost | +0.013 |
+| fdv_sanity | +0.028 |
+| buzz | +0.022 |
+| socials | +0.016 |
+| paid_boost | +0.011 |
 
 ## Last run log
 ```
-tick #10646  equity $315.19  cash $315.19  open 0
+tick #10647  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  113 raw candidates across 8 chains, 120 headlines/posts
-  6 passed gates | rejected: liquidity too thin x71, no h1 volume x27, too old x9
-  top: MOONCAT 0.67 | TWO 0.64 | QEPE 0.47 | TWO 0.47 | BITPE 0.35
-  tick bar 0.67 (top 10% of 6, floor 0.45)
+  95 raw candidates across 5 chains, 157 headlines/posts
+  3 passed gates | rejected: liquidity too thin x56, no h1 volume x17, unknown age x8, already discovered x5, too new (bot war) x3
+  top: Punch 0.53 | PUNCH 0.48 | BITPE 0.37
+  tick bar 0.53 (top 10% of 3, floor 0.45)
   no entries this tick
-  shadow: tracking 28, closed 3 this tick (1 would have won)
+  shadow: tracking 30, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
