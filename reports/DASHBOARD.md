@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-12T12:11:30+00:00`
+Updated `2026-12-12T12:23:28+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-12T12:11:30+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 11073 |
+| Ticks run | 11084 |
 
 ## Open positions
 
@@ -64,7 +64,7 @@ _refit on 2539 observations (2402 shadow, 137 real), 724 winners (29% base rate)
 
 ## Last run log
 ```
-  tick bar 0.68 (top 10% of 1, floor 0.45)
+  tick bar 0.63 (top 10% of 1, floor 0.45)
   no entries this tick
   shadow: tracking 19, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
@@ -72,32 +72,32 @@ _refit on 2539 observations (2402 shadow, 137 real), 724 winners (29% base rate)
     MISSED e/acc      peak +5180%  (scored 0.58)
   entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 done. equity $315.19 (-36.96% since start)
-tick #11063  equity $315.19  cash $315.19  open 0
+tick #11074  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 10 min)
-tick #11064  equity $315.19  cash $315.19  open 0
+tick #11075  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 9 min)
-tick #11065  equity $315.19  cash $315.19  open 0
+tick #11076  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 8 min)
-tick #11066  equity $315.19  cash $315.19  open 0
+tick #11077  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 7 min)
-tick #11067  equity $315.19  cash $315.19  open 0
+tick #11078  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 6 min)
-tick #11068  equity $315.19  cash $315.19  open 0
+tick #11079  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 5 min)
-tick #11069  equity $315.19  cash $315.19  open 0
+tick #11080  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 4 min)
-tick #11070  equity $315.19  cash $315.19  open 0
+tick #11081  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 3 min)
-tick #11071  equity $315.19  cash $315.19  open 0
+tick #11082  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 2 min)
-tick #11072  equity $315.19  cash $315.19  open 0
+tick #11083  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 1 min)
-tick #11073  equity $315.19  cash $315.19  open 0
+tick #11084  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  103 raw candidates across 6 chains, 117 headlines/posts
-  1 passed gates | rejected: liquidity too thin x53, no h1 volume x33, too old x8, already discovered x5, unknown age x1
-  top: CADDY 0.63
-  tick bar 0.63 (top 10% of 1, floor 0.45)
+  105 raw candidates across 6 chains, 157 headlines/posts
+  1 passed gates | rejected: liquidity too thin x53, no h1 volume x36, too old x8, already discovered x5, unknown age x1
+  top: CADDY 0.73
+  tick bar 0.68 (top 10% of 1, floor 0.45)
   no entries this tick
   shadow: tracking 19, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
