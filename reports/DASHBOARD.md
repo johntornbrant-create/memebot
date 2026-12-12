@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-12T03:38:43+00:00`
+Updated `2026-12-12T09:23:41+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-12T03:38:43+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 10918 |
+| Ticks run | 10919 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v205)
+## Learned weights (v206)
 
-_refit on 2517 observations (2380 shadow, 137 real), 717 winners (28% base rate)_
+_refit on 2539 observations (2402 shadow, 137 real), 724 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.129 |
-| liq_quality | +0.122 |
-| txn_depth | +0.121 |
+| turnover | +0.136 |
+| txn_depth | +0.124 |
+| liq_quality | +0.121 |
 | buy_pressure | +0.072 |
-| momentum_accel | +0.060 |
-| not_vertical | -0.048 |
-| age_sweet | +0.030 |
-| dip_in_uptrend | +0.029 |
-| fdv_sanity | +0.028 |
-| buzz | +0.022 |
-| socials | +0.016 |
-| paid_boost | +0.011 |
+| momentum_accel | +0.054 |
+| not_vertical | -0.052 |
+| buzz | +0.033 |
+| fdv_sanity | +0.029 |
+| age_sweet | +0.026 |
+| dip_in_uptrend | +0.024 |
+| socials | +0.022 |
+| paid_boost | +0.008 |
 
 ## Last run log
 ```
-tick #10918  equity $315.19  cash $315.19  open 0
+tick #10919  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  66 raw candidates across 6 chains, 157 headlines/posts
-  2 passed gates | rejected: liquidity too thin x33, no h1 volume x29, too old x2
-  top: Calypsius 0.58 | bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins 0.27
-  tick bar 0.58 (top 10% of 2, floor 0.45)
+  77 raw candidates across 5 chains, 157 headlines/posts
+  4 passed gates | rejected: liquidity too thin x53, no h1 volume x14, already discovered x5, too old x1
+  top: CALYPSO 0.80 | BEAT 0.54 | 丁未 0.51 | CLAVICULAR 0.31
+  tick bar 0.68 (top 10% of 4, floor 0.45)
   no entries this tick
-  shadow: tracking 20, closed 22 this tick (7 would have won)
+  shadow: tracking 20, closed 4 this tick (2 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
