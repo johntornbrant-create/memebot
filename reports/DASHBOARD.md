@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-13T10:08:31+00:00`
+Updated `2026-12-13T21:20:01+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-13T10:08:31+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 11434 |
+| Ticks run | 11435 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v207)
+## Learned weights (v208)
 
-_refit on 2555 observations (2418 shadow, 137 real), 730 winners (29% base rate)_
+_refit on 2563 observations (2426 shadow, 137 real), 731 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
 | turnover | +0.137 |
-| txn_depth | +0.124 |
-| liq_quality | +0.113 |
-| buy_pressure | +0.072 |
-| momentum_accel | +0.055 |
-| not_vertical | -0.047 |
-| buzz | +0.032 |
+| txn_depth | +0.125 |
+| liq_quality | +0.115 |
+| buy_pressure | +0.070 |
+| momentum_accel | +0.056 |
+| not_vertical | -0.048 |
+| buzz | +0.033 |
 | age_sweet | +0.028 |
-| dip_in_uptrend | +0.022 |
-| socials | +0.021 |
-| fdv_sanity | +0.018 |
+| dip_in_uptrend | +0.024 |
+| socials | +0.023 |
+| fdv_sanity | +0.017 |
 | paid_boost | +0.010 |
 
 ## Last run log
 ```
-tick #11434  equity $315.19  cash $315.19  open 0
+tick #11435  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  131 raw candidates across 7 chains, 157 headlines/posts
-  3 passed gates | rejected: liquidity too thin x86, no h1 volume x31, too old x4, already discovered x4, too new (bot war) x1
-  top: XMAS Dog 0.63 | PULSE 0.50 | zk256 0.22
-  tick bar 0.63 (top 10% of 3, floor 0.45)
+  99 raw candidates across 7 chains, 157 headlines/posts
+  5 passed gates | rejected: liquidity too thin x58, no h1 volume x26, already discovered x5, too old x3, exit-liquidity trap (FDV/liq) x1
+  top: 我羊你啊 0.78 | MPEPE 0.76 | Vibed 0.47 | PUNCH 0.43 | xQc 0.17
+  tick bar 0.67 (top 10% of 5, floor 0.45)
   no entries this tick
-  shadow: tracking 22, closed 4 this tick (1 would have won)
+  shadow: tracking 19, closed 8 this tick (3 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
