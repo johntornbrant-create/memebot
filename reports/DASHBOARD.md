@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-12T18:57:09+00:00`
+Updated `2026-12-13T04:18:09+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-12T18:57:09+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 11239 |
+| Ticks run | 11240 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v206)
+## Learned weights (v207)
 
-_refit on 2539 observations (2402 shadow, 137 real), 724 winners (29% base rate)_
+_refit on 2555 observations (2418 shadow, 137 real), 730 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.136 |
+| turnover | +0.137 |
 | txn_depth | +0.124 |
-| liq_quality | +0.121 |
+| liq_quality | +0.113 |
 | buy_pressure | +0.072 |
-| momentum_accel | +0.054 |
-| not_vertical | -0.052 |
-| buzz | +0.033 |
-| fdv_sanity | +0.029 |
-| age_sweet | +0.026 |
-| dip_in_uptrend | +0.024 |
-| socials | +0.022 |
-| paid_boost | +0.008 |
+| momentum_accel | +0.055 |
+| not_vertical | -0.047 |
+| buzz | +0.032 |
+| age_sweet | +0.028 |
+| dip_in_uptrend | +0.022 |
+| socials | +0.021 |
+| fdv_sanity | +0.018 |
+| paid_boost | +0.010 |
 
 ## Last run log
 ```
-tick #11239  equity $315.19  cash $315.19  open 0
+tick #11240  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  135 raw candidates across 5 chains, 157 headlines/posts
-  4 passed gates | rejected: liquidity too thin x93, no h1 volume x27, too old x7, already discovered x4
-  top: STATUS 0.83 | FAUCAT 0.80 | ASTERINU 0.76 | PUNCH 0.74
-  tick bar 0.68 (top 10% of 4, floor 0.45)
+  107 raw candidates across 7 chains, 157 headlines/posts
+  6 passed gates | rejected: liquidity too thin x48, no h1 volume x34, already discovered x9, too old x7, unknown age x2
+  top: CHEWNALD 0.66 | 吉羊羊 0.62 | FAUCAT 0.57 | BITPENGU 0.52 | BTC 0.49
+  tick bar 0.66 (top 10% of 6, floor 0.45)
   no entries this tick
-  shadow: tracking 16, closed 6 this tick (0 would have won)
+  shadow: tracking 18, closed 4 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
