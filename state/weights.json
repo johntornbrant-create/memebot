@@ -1,32 +1,18 @@
 {
-  "version": 208,
-  "fitted_on": 2563,
-  "n_shadow": 2426,
+  "version": 209,
+  "fitted_on": 2585,
+  "n_shadow": 2448,
   "n_real": 137,
   "base_rate": 0.285,
-  "threshold": 0.67,
+  "threshold": 0.662,
   "selectivity_pct": 0.74,
   "diagnosis": [
     "stop set -35% but filling -58% - gapping, not a stop. Reduce size rather than tighten."
   ],
   "edge_pp": 20.3,
   "stop_actual": -0.584,
-  "note": "refit on 2563 observations (2426 shadow, 137 real), 731 winners (29% base rate)",
+  "note": "refit on 2585 observations (2448 shadow, 137 real), 736 winners (28% base rate)",
   "prev_weights": {
-    "liq_quality": 0.1131,
-    "turnover": 0.1365,
-    "buy_pressure": 0.0718,
-    "momentum_accel": 0.0552,
-    "not_vertical": -0.047,
-    "age_sweet": 0.0275,
-    "socials": 0.0214,
-    "fdv_sanity": 0.0184,
-    "txn_depth": 0.1241,
-    "dip_in_uptrend": 0.0224,
-    "buzz": 0.0318,
-    "paid_boost": 0.0097
-  },
-  "weights": {
     "liq_quality": 0.1152,
     "turnover": 0.1371,
     "buy_pressure": 0.0701,
@@ -39,5 +25,19 @@
     "dip_in_uptrend": 0.0239,
     "buzz": 0.0328,
     "paid_boost": 0.0096
+  },
+  "weights": {
+    "liq_quality": 0.1224,
+    "turnover": 0.1349,
+    "buy_pressure": 0.0669,
+    "momentum_accel": 0.0585,
+    "not_vertical": -0.0485,
+    "age_sweet": 0.0308,
+    "socials": 0.0195,
+    "fdv_sanity": 0.015,
+    "txn_depth": 0.1256,
+    "dip_in_uptrend": 0.0237,
+    "buzz": 0.0397,
+    "paid_boost": 0.0115
   }
 }
