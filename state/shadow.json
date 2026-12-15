@@ -23,8 +23,8 @@
   "score": 0.4488,
   "taken": false,
   "peak": 0.3483931066604564,
-  "trough": -0.740055891942245,
-  "last": 6.683e-05
+  "trough": -0.7766185374941779,
+  "last": 4.796e-05
  },
  "solana:GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump": {
   "t0": "2026-12-14T16:03:17+00:00",
@@ -78,7 +78,7 @@
   "taken": false,
   "peak": 0.5950479233226835,
   "trough": -0.19568690095846653,
-  "last": 0.0003384
+  "last": 0.0003141
  },
  "solana:7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump": {
   "t0": "2026-12-14T17:15:23+00:00",
@@ -131,8 +131,8 @@
   "score": 0.5079,
   "taken": false,
   "peak": 12.70547581073897,
-  "trough": -0.9927698032961191,
-  "last": 1.36e-06
+  "trough": -0.9930409356725146,
+  "last": 1.309e-06
  },
  "solana:HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump": {
   "t0": "2026-12-14T17:39:22+00:00",
@@ -184,9 +184,9 @@
   },
   "score": 0.7118,
   "taken": false,
-  "peak": 6.884999334486889,
+  "peak": 7.779448955144417,
   "trough": 0.0,
-  "last": 0.0005746
+  "last": 0.0006596
  },
  "solana:Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump": {
   "t0": "2026-12-14T18:51:22+00:00",
@@ -240,7 +240,7 @@
   "taken": false,
   "peak": 0.36350364963503634,
   "trough": -0.14501216545012174,
-  "last": 0.0002644
+  "last": 0.0002626
  },
  "bsc:0x4D2550D4cD43DAf8dDD1f904577cf2575D917777": {
   "t0": "2026-12-15T08:31:23+00:00",
@@ -266,8 +266,8 @@
   "score": 0.7383,
   "taken": false,
   "peak": 0.0375968259965993,
-  "trough": -0.996438692612885,
-  "last": 1.885e-06
+  "trough": -0.9965067069714717,
+  "last": 1.849e-06
  },
  "solana:DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump": {
   "t0": "2026-12-15T08:31:23+00:00",
@@ -294,7 +294,7 @@
   "taken": false,
   "peak": 0.010980966325036423,
   "trough": -0.30834553440702783,
-  "last": 9.448e-05
+  "last": 9.596e-05
  },
  "solana:KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump": {
   "t0": "2026-12-15T14:15:43+00:00",
@@ -319,8 +319,35 @@
   },
   "score": 0.3976,
   "taken": false,
-  "peak": 0.8915060670949322,
+  "peak": 1.0811325243873422,
   "trough": 0.0,
-  "last": 0.000795
+  "last": 0.0008747
+ },
+ "ethereum:0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693": {
+  "t0": "2026-12-15T15:15:45+00:00",
+  "symbol": "wQBT",
+  "chain": "ethereum",
+  "address": "0x732a8F6c63e10EE99aD2C0c229d6607D0ac7e693",
+  "price0": 0.1346,
+  "liq0": 256662.11,
+  "features": {
+   "liq_quality": 0.914,
+   "turnover": 0.0889,
+   "buy_pressure": 0.5278,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.5569,
+   "socials": 0.65,
+   "fdv_sanity": 1.0,
+   "txn_depth": 0.86,
+   "dip_in_uptrend": 0.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.4868,
+  "taken": false,
+  "peak": 0.0,
+  "trough": 0.0,
+  "last": 0.1346
  }
 }
