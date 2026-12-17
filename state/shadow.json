@@ -1,31 +1,4 @@
 {
- "solana:H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": {
-  "t0": "2026-12-16T23:47:47+00:00",
-  "symbol": "stonks",
-  "chain": "solana",
-  "address": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
-  "price0": 0.0001936,
-  "liq0": 27162.35,
-  "features": {
-   "liq_quality": 0.4024,
-   "turnover": 0.0,
-   "buy_pressure": 0.3193,
-   "momentum_accel": 1.0,
-   "not_vertical": 0.0,
-   "age_sweet": 0.0441,
-   "socials": 0.65,
-   "fdv_sanity": 0.9529,
-   "txn_depth": 0.412,
-   "dip_in_uptrend": 1.0,
-   "buzz": 0.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.4161,
-  "taken": false,
-  "peak": 0.0,
-  "trough": -0.9582696280991736,
-  "last": 1.644e-05
- },
  "solana:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": {
   "t0": "2026-12-17T00:35:46+00:00",
   "symbol": "AgenTWO",
@@ -104,8 +77,8 @@
   "score": 0.6696,
   "taken": false,
   "peak": 8.611374407582938,
-  "trough": -0.9981469194312796,
-  "last": 1.955e-06
+  "trough": -0.9986369668246445,
+  "last": 1.438e-06
  },
  "ethereum:0x970a4269e6c95d06eD485a2b4C90fA6775956c76": {
   "t0": "2026-12-17T05:39:09+00:00",
@@ -159,7 +132,7 @@
   "taken": false,
   "peak": 0.23256637168141614,
   "trough": -0.6740176991150442,
-  "last": 0.0001294
+  "last": 0.0001343
  },
  "ethereum:0x752929d0cc3B4A8cE449D4d58372b616bF2AB936": {
   "t0": "2026-12-17T06:26:53+00:00",
@@ -186,7 +159,7 @@
   "taken": false,
   "peak": 0.13622754491017974,
   "trough": -0.5642215568862274,
-  "last": 5.822e-05
+  "last": 5.86e-05
  },
  "ethereum:0x9B97462dDbFfD267c4EF31B128c81d83b4E06C86": {
   "t0": "2026-12-17T07:02:53+00:00",
@@ -240,7 +213,7 @@
   "taken": false,
   "peak": 0.5666818388711881,
   "trough": -0.9935229858898498,
-  "last": 1.51e-06
+  "last": 1.48e-06
  },
  "ethereum:0x08Be114e283e0b1ea11F26b163dEE9F6AD320935": {
   "t0": "2026-12-17T12:51:34+00:00",
@@ -294,7 +267,7 @@
   "taken": false,
   "peak": 1.7484696716750139,
   "trough": -0.26599888703394536,
-  "last": 0.004634
+  "last": 0.004845
  },
  "ethereum:0xbC251340d491CC0750aFE3bFa032b0aE500551d9": {
   "t0": "2026-12-17T12:51:34+00:00",
@@ -321,7 +294,7 @@
   "taken": false,
   "peak": 0.24307036247334746,
   "trough": -0.7665955934612652,
-  "last": 0.003424
+  "last": 0.003763
  },
  "solana:23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump": {
   "t0": "2026-12-17T12:51:34+00:00",
@@ -375,7 +348,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.2015573770491803,
-  "last": 0.001077
+  "last": 0.001139
  },
  "base:0x56de715ea2c89975cEE4fC7105df008Fe38d6E01": {
   "t0": "2026-12-17T18:41:42+00:00",
@@ -401,8 +374,8 @@
   "score": 0.5738,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.34487394957983186,
-  "last": 7.796e-05
+  "trough": -0.395546218487395,
+  "last": 7.193e-05
  },
  "solana:EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump": {
   "t0": "2026-12-17T18:41:42+00:00",
@@ -456,7 +429,7 @@
   "taken": false,
   "peak": 0.40794223826714804,
   "trough": 0.0,
-  "last": 0.0001568
+  "last": 0.0001585
  },
  "solana:AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": {
   "t0": "2026-12-17T20:03:12+00:00",
@@ -482,8 +455,8 @@
   "score": 0.7889,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.3622974963181148,
-  "last": 0.0001299
+  "trough": -0.36475208640157086,
+  "last": 0.0001294
  },
  "solana:AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -510,7 +483,7 @@
   "taken": false,
   "peak": 0.5939289805269188,
   "trough": -0.10194730813287511,
-  "last": 0.000233
+  "last": 0.0002361
  },
  "solana:BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -537,7 +510,7 @@
   "taken": false,
   "peak": 0.13974931566056759,
   "trough": -0.18988618354703946,
-  "last": 0.0005623
+  "last": 0.0005709
  },
  "solana:5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -564,7 +537,7 @@
   "taken": false,
   "peak": 0.009803921568627416,
   "trough": -0.03202614379084967,
-  "last": 0.0004608
+  "last": 0.0004625
  },
  "solana:44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -589,9 +562,9 @@
   },
   "score": 0.3461,
   "taken": false,
-  "peak": 0.13611713665943603,
+  "peak": 0.18492407809110611,
   "trough": -0.04446854663774413,
-  "last": 0.0001917
+  "last": 0.0002185
  },
  "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
   "t0": "2026-12-17T22:10:39+00:00",
@@ -618,6 +591,6 @@
   "taken": false,
   "peak": 0.02522375915378361,
   "trough": -0.9774918633034988,
-  "last": 2.362e-06
+  "last": 2.23e-06
  }
 }
