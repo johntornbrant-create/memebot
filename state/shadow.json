@@ -24,7 +24,7 @@
   "taken": false,
   "peak": 0.09026548672566381,
   "trough": -0.9894778761061946,
-  "last": 1.266e-06
+  "last": 1.245e-06
  },
  "bsc:0xb396207310De7d7F60E56EF6fd1bB80668dF9999": {
   "t0": "2026-12-16T08:29:51+00:00",
@@ -51,7 +51,7 @@
   "taken": false,
   "peak": 0.30895522388059704,
   "trough": -0.4536567164179105,
-  "last": 9.831e-05
+  "last": 0.0001338
  },
  "arbitrum:0xe8347B863388526C52d5054591f2a659e7EDf951": {
   "t0": "2026-12-16T10:41:36+00:00",
@@ -76,9 +76,9 @@
   },
   "score": 0.7209,
   "taken": false,
-  "peak": 11.108231502618505,
+  "peak": 11.466765140324965,
   "trough": 0.0,
-  "last": 0.09017
+  "last": 0.09284
  },
  "ethereum:0x2bd68F8d10a6D2DA6438f452aee034c0B3c89051": {
   "t0": "2026-12-16T11:05:36+00:00",
@@ -105,7 +105,7 @@
   "taken": false,
   "peak": 0.08479776847977694,
   "trough": -0.3160390516039051,
-  "last": 0.003889
+  "last": 0.002567
  },
  "ethereum:0x919aD8872E15119011917CC370460F5a49331738": {
   "t0": "2026-12-16T11:05:36+00:00",
@@ -157,9 +157,9 @@
   },
   "score": 0.5491,
   "taken": false,
-  "peak": 0.0068242133198535004,
+  "peak": 0.6466573992164792,
   "trough": -0.5698218122077594,
-  "last": 0.005553
+  "last": 0.01303
  },
  "ethereum:0x621E395044A721896A5bd9da2947d2CcF39aC8E5": {
   "t0": "2026-12-16T11:05:36+00:00",
@@ -186,7 +186,7 @@
   "taken": false,
   "peak": 0.8041431261770247,
   "trough": -0.9998719397363465,
-  "last": 4.607e-06
+  "last": 1.398e-06
  },
  "ethereum:0xb032A9fe75Ca62606D15bb095b385060860e6906": {
   "t0": "2026-12-16T11:29:39+00:00",
@@ -213,7 +213,7 @@
   "taken": false,
   "peak": 2.421784179934294,
   "trough": -0.08617639625979268,
-  "last": 0.008989
+  "last": 0.006286
  },
  "bsc:0x8544D20d4a4Eda43Aa1302e2cFC5d6870F487777": {
   "t0": "2026-12-16T12:05:37+00:00",
@@ -240,7 +240,7 @@
   "taken": false,
   "peak": 0.030672708260718107,
   "trough": -0.9934053677239456,
-  "last": 1.972e-06
+  "last": 1.952e-06
  },
  "solana:8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump": {
   "t0": "2026-12-16T13:17:40+00:00",
@@ -266,8 +266,8 @@
   "score": 0.5925,
   "taken": false,
   "peak": 1.2035087719298247,
-  "trough": -0.6545363408521303,
-  "last": 0.0001323
+  "trough": -0.663609022556391,
+  "last": 6.711e-05
  },
  "solana:8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump": {
   "t0": "2026-12-16T13:29:40+00:00",
@@ -294,7 +294,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.9388813712223726,
-  "last": 1.507e-05
+  "last": 1.694e-05
  },
  "solana:5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -321,7 +321,7 @@
   "taken": false,
   "peak": 0.6982600732600732,
   "trough": -0.13736263736263743,
-  "last": 0.002506
+  "last": 0.001895
  },
  "bsc:0xa745DB7Bb834E22f9B8CF8A44737ce8C43f37777": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -348,7 +348,7 @@
   "taken": false,
   "peak": 0.4324465310380803,
   "trough": -0.19666145018257697,
-  "last": 0.0001894
+  "last": 0.0001966
  },
  "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -375,7 +375,7 @@
   "taken": false,
   "peak": 2.5837145471180234,
   "trough": -0.12168344007319298,
-  "last": 0.0006976
+  "last": 0.0007755
  },
  "solana:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -401,8 +401,8 @@
   "score": 0.4424,
   "taken": false,
   "peak": 0.2960893854748601,
-  "trough": -0.1381946486327551,
-  "last": 0.0003818
+  "trough": -0.14172302264039993,
+  "last": 0.0002919
  },
  "solana:7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -429,7 +429,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.4811777860603802,
-  "last": 0.0001892
+  "last": 0.0001739
  },
  "solana:jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -456,7 +456,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.8009194395796848,
-  "last": 5.698e-05
+  "last": 8.989e-05
  },
  "solana:F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": {
   "t0": "2026-12-16T21:00:04+00:00",
@@ -482,8 +482,8 @@
   "score": 0.3133,
   "taken": false,
   "peak": 0.058487247141600696,
-  "trough": -0.3465259454705365,
-  "last": 0.0001493
+  "trough": -0.48680738786279676,
+  "last": 0.0001167
  },
  "ethereum:0xA26D7B99ceDd431db8725232B9Ef1b44D9641cA3": {
   "t0": "2026-12-16T21:59:47+00:00",
@@ -537,7 +537,7 @@
   "taken": false,
   "peak": 1.3573253833049401,
   "trough": 0.0,
-  "last": 0.000756
+  "last": 0.0007266
  },
  "solana:7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump": {
   "t0": "2026-12-16T22:11:51+00:00",
@@ -564,7 +564,7 @@
   "taken": false,
   "peak": 0.3531468531468531,
   "trough": -0.9936655011655011,
-  "last": 1.105e-06
+  "last": 1.117e-06
  },
  "solana:H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump": {
   "t0": "2026-12-16T23:47:47+00:00",
@@ -591,7 +591,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.9582696280991736,
-  "last": 1.14e-05
+  "last": 2.317e-05
  },
  "solana:7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump": {
   "t0": "2026-12-17T00:35:46+00:00",
@@ -617,8 +617,8 @@
   "score": 0.5159,
   "taken": false,
   "peak": 0.26919242273180455,
-  "trough": -0.15619807244931871,
-  "last": 0.0002658
+  "trough": -0.996321036889332,
+  "last": 1.107e-06
  },
  "solana:EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump": {
   "t0": "2026-12-17T01:47:46+00:00",
@@ -644,7 +644,61 @@
   "score": 0.519,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.2738611713665944,
-  "last": 0.0001518
+  "trough": -0.9937527114967462,
+  "last": 1.152e-06
+ },
+ "ethereum:0x37119F639a4Ffd8D8DB0328CC23e8623713b0B82": {
+  "t0": "2026-12-17T05:39:09+00:00",
+  "symbol": "Ether",
+  "chain": "ethereum",
+  "address": "0x37119F639a4Ffd8D8DB0328CC23e8623713b0B82",
+  "price0": 0.001055,
+  "liq0": 75584.86,
+  "features": {
+   "liq_quality": 0.8638,
+   "turnover": 0.5571,
+   "buy_pressure": 0.8207,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.8089,
+   "socials": 0.0,
+   "fdv_sanity": 0.8007,
+   "txn_depth": 0.7471,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.3333,
+   "paid_boost": 0.0
+  },
+  "score": 0.6696,
+  "taken": false,
+  "peak": 0.0,
+  "trough": 0.0,
+  "last": 0.001055
+ },
+ "ethereum:0x970a4269e6c95d06eD485a2b4C90fA6775956c76": {
+  "t0": "2026-12-17T05:39:09+00:00",
+  "symbol": "AGENC",
+  "chain": "ethereum",
+  "address": "0x970a4269e6c95d06eD485a2b4C90fA6775956c76",
+  "price0": 0.01374,
+  "liq0": 276116.47,
+  "features": {
+   "liq_quality": 0.8904,
+   "turnover": 0.2685,
+   "buy_pressure": 1.0,
+   "momentum_accel": 0.0,
+   "not_vertical": 0.9539,
+   "age_sweet": 0.1456,
+   "socials": 0.0,
+   "fdv_sanity": 0.005,
+   "txn_depth": 0.7019,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.5103,
+  "taken": false,
+  "peak": 0.0,
+  "trough": 0.0,
+  "last": 0.01374
  }
 }

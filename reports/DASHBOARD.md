@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-17T02:47:48+00:00`
+Updated `2026-12-17T05:39:11+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-17T02:47:48+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 12836 |
+| Ticks run | 12838 |
 
 ## Open positions
 
@@ -43,63 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v212)
+## Learned weights (v213)
 
-_refit on 2618 observations (2481 shadow, 137 real), 749 winners (29% base rate)_
+_refit on 2635 observations (2498 shadow, 137 real), 756 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.135 |
-| txn_depth | +0.128 |
-| liq_quality | +0.120 |
+| turnover | +0.136 |
+| txn_depth | +0.126 |
+| liq_quality | +0.121 |
 | buy_pressure | +0.069 |
-| momentum_accel | +0.057 |
-| not_vertical | -0.045 |
+| momentum_accel | +0.053 |
+| not_vertical | -0.047 |
 | buzz | +0.036 |
-| age_sweet | +0.030 |
-| dip_in_uptrend | +0.028 |
-| socials | +0.023 |
-| fdv_sanity | +0.012 |
-| paid_boost | +0.010 |
+| age_sweet | +0.028 |
+| dip_in_uptrend | +0.026 |
+| socials | +0.021 |
+| fdv_sanity | +0.017 |
+| paid_boost | +0.009 |
 
 ## Last run log
 ```
-  tick bar 0.68 (top 10% of 3, floor 0.45)
-  no entries this tick
-  shadow: tracking 24, closed 0 this tick (0 would have won)
-    MISSED NI         peak +277296%  (scored 0.21)
-    MISSED GTAX       peak +11365%  (scored 0.25)
-    MISSED e/acc      peak +5180%  (scored 0.58)
-  entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
-done. equity $315.19 (-36.96% since start)
-tick #12826  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 10 min)
-tick #12827  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 9 min)
-tick #12828  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 8 min)
-tick #12829  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 7 min)
-tick #12830  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 6 min)
-tick #12831  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 5 min)
-tick #12832  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 4 min)
-tick #12833  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 3 min)
-tick #12834  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 2 min)
-tick #12835  equity $315.19  cash $315.19  open 0
-exits-only pass. equity $315.19 (next scan in 1 min)
-tick #12836  equity $315.19  cash $315.19  open 0
+tick #12838  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  111 raw candidates across 8 chains, 157 headlines/posts
-  3 passed gates | rejected: liquidity too thin x71, no h1 volume x30, already discovered x6, too old x1
-  top: ASSTRA 0.67 | BROKBTC 0.46 | BI 0.37
-  tick bar 0.67 (top 10% of 3, floor 0.45)
+  148 raw candidates across 8 chains, 157 headlines/posts
+  6 passed gates | rejected: liquidity too thin x81, no h1 volume x38, already discovered x10, too old x9, too new (bot war) x3
+  top: Ether 0.67 | BROK 0.57 | LIZ 0.57 | AGENC 0.51 | ASSTRA 0.43
+  tick bar 0.67 (top 10% of 6, floor 0.45)
   no entries this tick
-  shadow: tracking 24, closed 0 this tick (0 would have won)
+  shadow: tracking 26, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
