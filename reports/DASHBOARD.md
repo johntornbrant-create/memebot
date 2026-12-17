@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-17T11:29:12+00:00`
+Updated `2026-12-17T12:51:35+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-17T11:29:12+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 13021 |
+| Ticks run | 13022 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v213)
+## Learned weights (v214)
 
-_refit on 2635 observations (2498 shadow, 137 real), 756 winners (29% base rate)_
+_refit on 2642 observations (2505 shadow, 137 real), 760 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.136 |
-| txn_depth | +0.126 |
+| turnover | +0.131 |
+| txn_depth | +0.125 |
 | liq_quality | +0.121 |
-| buy_pressure | +0.069 |
-| momentum_accel | +0.053 |
-| not_vertical | -0.047 |
-| buzz | +0.036 |
+| buy_pressure | +0.071 |
+| momentum_accel | +0.054 |
+| not_vertical | -0.042 |
+| buzz | +0.035 |
 | age_sweet | +0.028 |
-| dip_in_uptrend | +0.026 |
-| socials | +0.021 |
-| fdv_sanity | +0.017 |
+| dip_in_uptrend | +0.028 |
+| socials | +0.018 |
+| fdv_sanity | +0.011 |
 | paid_boost | +0.009 |
 
 ## Last run log
 ```
-tick #13021  equity $315.19  cash $315.19  open 0
+tick #13022  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  147 raw candidates across 7 chains, 147 headlines/posts
-  3 passed gates | rejected: liquidity too thin x119, no h1 volume x22, unknown age x2, already discovered x1
-  top: ASSTRA 0.57 | ETHER 0.49 | AI 0.40
-  tick bar 0.57 (top 10% of 3, floor 0.45)
+  88 raw candidates across 6 chains, 147 headlines/posts
+  6 passed gates | rejected: liquidity too thin x60, no h1 volume x14, already discovered x6, too new (bot war) x1, too old x1
+  top: MORTISE 0.72 | LIZ 0.59 | Ether 0.57 | ASSTRA 0.52 | BROK 0.49
+  tick bar 0.68 (top 10% of 6, floor 0.45)
   no entries this tick
-  shadow: tracking 23, closed 5 this tick (4 would have won)
+  shadow: tracking 25, closed 2 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
