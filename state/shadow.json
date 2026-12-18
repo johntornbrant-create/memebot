@@ -1,31 +1,4 @@
 {
- "ethereum:0x752929d0cc3B4A8cE449D4d58372b616bF2AB936": {
-  "t0": "2026-12-17T06:26:53+00:00",
-  "symbol": "ETHER",
-  "chain": "ethereum",
-  "address": "0x752929d0cc3B4A8cE449D4d58372b616bF2AB936",
-  "price0": 0.0001336,
-  "liq0": 58457.11,
-  "features": {
-   "liq_quality": 0.7582,
-   "turnover": 0.1347,
-   "buy_pressure": 0.4167,
-   "momentum_accel": 0.0,
-   "not_vertical": 1.0,
-   "age_sweet": 0.7456,
-   "socials": 0.2,
-   "fdv_sanity": 1.0,
-   "txn_depth": 0.9202,
-   "dip_in_uptrend": 0.0,
-   "buzz": 0.3333,
-   "paid_boost": 0.06
-  },
-  "score": 0.4823,
-  "taken": false,
-  "peak": 0.13622754491017974,
-  "trough": -0.6056886227544911,
-  "last": 6.862e-05
- },
  "ethereum:0x9B97462dDbFfD267c4EF31B128c81d83b4E06C86": {
   "t0": "2026-12-17T07:02:53+00:00",
   "symbol": "TOYS",
@@ -132,7 +105,7 @@
   "taken": false,
   "peak": 2.4507512520868113,
   "trough": -0.5355036171396772,
-  "last": 0.001455
+  "last": 0.0009653
  },
  "ethereum:0xbC251340d491CC0750aFE3bFa032b0aE500551d9": {
   "t0": "2026-12-17T12:51:34+00:00",
@@ -213,7 +186,7 @@
   "taken": false,
   "peak": 0.1852459016393444,
   "trough": -0.2612295081967213,
-  "last": 0.001373
+  "last": 0.001333
  },
  "base:0x56de715ea2c89975cEE4fC7105df008Fe38d6E01": {
   "t0": "2026-12-17T18:41:42+00:00",
@@ -240,7 +213,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.7284033613445378,
-  "last": 3.322e-05
+  "last": 3.272e-05
  },
  "solana:EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump": {
   "t0": "2026-12-17T18:41:42+00:00",
@@ -294,7 +267,7 @@
   "taken": false,
   "peak": 0.40794223826714804,
   "trough": -0.2827436823104694,
-  "last": 0.0001254
+  "last": 0.0001184
  },
  "solana:AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump": {
   "t0": "2026-12-17T20:03:12+00:00",
@@ -348,7 +321,7 @@
   "taken": false,
   "peak": 0.5939289805269188,
   "trough": -0.10194730813287511,
-  "last": 0.0002226
+  "last": 0.0002231
  },
  "solana:BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -375,7 +348,7 @@
   "taken": false,
   "peak": 0.13974931566056759,
   "trough": -0.2635066993228642,
-  "last": 0.0005677
+  "last": 0.0005699
  },
  "solana:5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump": {
   "t0": "2026-12-17T21:58:53+00:00",
@@ -429,7 +402,7 @@
   "taken": false,
   "peak": 0.5726681127982645,
   "trough": -0.06399132321041223,
-  "last": 0.0001726
+  "last": 0.0001731
  },
  "solana:9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
   "t0": "2026-12-17T22:10:39+00:00",
@@ -483,7 +456,7 @@
   "taken": false,
   "peak": 0.2559950171286203,
   "trough": -0.8601993148551853,
-  "last": 4.489e-05
+  "last": 4.535e-05
  },
  "ethereum:0x014e9bf840F691428c48469896B0f61135771e7b": {
   "t0": "2026-12-18T02:34:40+00:00",
@@ -616,9 +589,9 @@
   },
   "score": 0.4472,
   "taken": false,
-  "peak": 0.49459840300610614,
+  "peak": 0.5847815875998121,
   "trough": -0.16674495068107087,
-  "last": 0.0003038
+  "last": 0.0003374
  },
  "ethereum:0x1dAee926D1005e8389dF2fbBB764118D075C7835": {
   "t0": "2026-12-18T05:14:27+00:00",
@@ -671,7 +644,61 @@
   "score": 0.4517,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.3164983164983164,
-  "last": 0.0001346
+  "trough": -0.4242424242424242,
+  "last": 0.0001026
+ },
+ "bsc:0xFf0063425a603d4450405cE65c97b5f2Fe6B5C74": {
+  "t0": "2026-12-18T06:38:27+00:00",
+  "symbol": "LAURA",
+  "chain": "bsc",
+  "address": "0xFf0063425a603d4450405cE65c97b5f2Fe6B5C74",
+  "price0": 0.1581,
+  "liq0": 404450.74,
+  "features": {
+   "liq_quality": 0.7359,
+   "turnover": 0.9482,
+   "buy_pressure": 1.0,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.7267,
+   "socials": 0.35,
+   "fdv_sanity": 0.2419,
+   "txn_depth": 0.6985,
+   "dip_in_uptrend": 1.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.7644,
+  "taken": false,
+  "peak": 0.0,
+  "trough": -0.015812776723592714,
+  "last": 0.1556
+ },
+ "solana:2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump": {
+  "t0": "2026-12-18T06:38:27+00:00",
+  "symbol": "e/opt",
+  "chain": "solana",
+  "address": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
+  "price0": 0.0001396,
+  "liq0": 33339.88,
+  "features": {
+   "liq_quality": 0.4941,
+   "turnover": 0.0,
+   "buy_pressure": 0.2715,
+   "momentum_accel": 1.0,
+   "not_vertical": 0.0,
+   "age_sweet": 0.2412,
+   "socials": 0.65,
+   "fdv_sanity": 1.0,
+   "txn_depth": 0.3642,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.1667,
+   "paid_boost": 0.0
+  },
+  "score": 0.4128,
+  "taken": false,
+  "peak": 0.09742120343839544,
+  "trough": 0.0,
+  "last": 0.0001532
  }
 }
