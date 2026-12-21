@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-21T02:33:24+00:00`
+Updated `2026-12-21T05:16:09+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-21T02:33:24+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 15423 |
+| Ticks run | 15424 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v220)
+## Learned weights (v221)
 
-_refit on 2721 observations (2584 shadow, 137 real), 790 winners (29% base rate)_
+_refit on 2749 observations (2612 shadow, 137 real), 801 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
-| turnover | +0.128 |
-| txn_depth | +0.125 |
-| liq_quality | +0.122 |
-| buy_pressure | +0.076 |
-| momentum_accel | +0.049 |
-| not_vertical | -0.044 |
-| buzz | +0.034 |
-| dip_in_uptrend | +0.033 |
-| age_sweet | +0.033 |
-| socials | +0.012 |
+| turnover | +0.130 |
+| txn_depth | +0.126 |
+| liq_quality | +0.123 |
+| buy_pressure | +0.073 |
+| momentum_accel | +0.048 |
+| not_vertical | -0.043 |
+| buzz | +0.033 |
+| dip_in_uptrend | +0.031 |
+| age_sweet | +0.029 |
+| socials | +0.015 |
+| fdv_sanity | +0.011 |
 | paid_boost | +0.008 |
-| fdv_sanity | +0.008 |
 
 ## Last run log
 ```
-tick #15423  equity $315.19  cash $315.19  open 0
+tick #15424  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  104 raw candidates across 7 chains, 147 headlines/posts
-  2 passed gates | rejected: liquidity too thin x69, no h1 volume x25, already discovered x5, exit-liquidity trap (FDV/liq) x1, too old x1
-  top: SOLC 0.61 | SCLAUDE 0.37
-  tick bar 0.61 (top 10% of 2, floor 0.45)
+  137 raw candidates across 8 chains, 147 headlines/posts
+  3 passed gates | rejected: liquidity too thin x93, no h1 volume x28, too old x7, already discovered x5, unknown age x1
+  top: Cheese 0.75 | ASSEMBLY 0.72 | FLOKIMAS 0.57
+  tick bar 0.71 (top 10% of 3, floor 0.45)
   no entries this tick
-  shadow: tracking 26, closed 4 this tick (1 would have won)
+  shadow: tracking 29, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED e/acc      peak +5180%  (scored 0.58)
