@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-22T19:42:57+00:00`
+Updated `2026-12-22T21:07:41+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-22T19:42:57+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16094 |
+| Ticks run | 16095 |
 
 ## Open positions
 
@@ -64,14 +64,14 @@ _refit on 2781 observations (2644 shadow, 137 real), 817 winners (29% base rate)
 
 ## Last run log
 ```
-tick #16094  equity $315.19  cash $315.19  open 0
+tick #16095  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  128 raw candidates across 6 chains, 145 headlines/posts
-  3 passed gates | rejected: liquidity too thin x96, no h1 volume x19, too old x7, already discovered x2, unknown age x1
-  top: CLANKER 0.49 | SWEENY 0.48 | BANTHROPIC 0.35
-  tick bar 0.49 (top 10% of 3, floor 0.45)
+  112 raw candidates across 6 chains, 145 headlines/posts
+  5 passed gates | rejected: liquidity too thin x74, no h1 volume x17, too old x8, unknown age x4, too new (bot war) x2
+  top: GOOSE 0.64 | MEMEOS 0.60 | RATTLE 0.46 | CLANKER 0.36 | BTCC 0.34
+  tick bar 0.64 (top 10% of 5, floor 0.45)
   no entries this tick
-  shadow: tracking 22, closed 6 this tick (0 would have won)
+  shadow: tracking 21, closed 4 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
