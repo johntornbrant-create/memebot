@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-22T21:07:41+00:00`
+Updated `2026-12-22T22:57:13+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-22T21:07:41+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16095 |
+| Ticks run | 16096 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v224)
+## Learned weights (v225)
 
-_refit on 2781 observations (2644 shadow, 137 real), 817 winners (29% base rate)_
+_refit on 2800 observations (2663 shadow, 137 real), 823 winners (29% base rate)_
 
 | Feature | Weight |
 |---|---|
 | txn_depth | +0.134 |
-| turnover | +0.129 |
-| liq_quality | +0.114 |
-| buy_pressure | +0.079 |
-| momentum_accel | +0.044 |
-| not_vertical | -0.041 |
-| buzz | +0.035 |
-| dip_in_uptrend | +0.030 |
-| age_sweet | +0.029 |
-| socials | +0.015 |
-| fdv_sanity | +0.010 |
-| paid_boost | +0.004 |
+| turnover | +0.126 |
+| liq_quality | +0.117 |
+| buy_pressure | +0.080 |
+| momentum_accel | +0.045 |
+| not_vertical | -0.038 |
+| buzz | +0.037 |
+| age_sweet | +0.031 |
+| dip_in_uptrend | +0.028 |
+| socials | +0.011 |
+| fdv_sanity | +0.011 |
+| paid_boost | +0.005 |
 
 ## Last run log
 ```
-tick #16095  equity $315.19  cash $315.19  open 0
+tick #16096  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  112 raw candidates across 6 chains, 145 headlines/posts
-  5 passed gates | rejected: liquidity too thin x74, no h1 volume x17, too old x8, unknown age x4, too new (bot war) x2
-  top: GOOSE 0.64 | MEMEOS 0.60 | RATTLE 0.46 | CLANKER 0.36 | BTCC 0.34
-  tick bar 0.64 (top 10% of 5, floor 0.45)
+  121 raw candidates across 6 chains, 145 headlines/posts
+  3 passed gates | rejected: liquidity too thin x92, too old x12, no h1 volume x11, already discovered x2, unknown age x1
+  top: ZSHIB 0.64 | ROBO 0.46 | CLANKER 0.41
+  tick bar 0.64 (top 10% of 3, floor 0.45)
   no entries this tick
-  shadow: tracking 21, closed 4 this tick (1 would have won)
+  shadow: tracking 23, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
