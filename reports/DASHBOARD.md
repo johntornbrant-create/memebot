@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-23T20:39:24+00:00`
+Updated `2026-12-23T22:48:55+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-23T20:39:24+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16389 |
+| Ticks run | 16390 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v226)
+## Learned weights (v227)
 
-_refit on 2806 observations (2669 shadow, 137 real), 829 winners (30% base rate)_
+_refit on 2818 observations (2681 shadow, 137 real), 832 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
 | txn_depth | +0.133 |
-| turnover | +0.125 |
-| liq_quality | +0.117 |
-| buy_pressure | +0.080 |
-| momentum_accel | +0.046 |
-| not_vertical | -0.038 |
-| buzz | +0.036 |
-| age_sweet | +0.034 |
+| turnover | +0.123 |
+| liq_quality | +0.120 |
+| buy_pressure | +0.081 |
+| momentum_accel | +0.045 |
+| not_vertical | -0.039 |
+| buzz | +0.039 |
+| age_sweet | +0.035 |
 | dip_in_uptrend | +0.028 |
 | fdv_sanity | +0.011 |
-| socials | +0.010 |
-| paid_boost | +0.005 |
+| socials | +0.008 |
+| paid_boost | +0.003 |
 
 ## Last run log
 ```
-tick #16389  equity $315.19  cash $315.19  open 0
+tick #16390  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  97 raw candidates across 5 chains, 147 headlines/posts
-  13 passed gates | rejected: liquidity too thin x66, no h1 volume x10, too old x4, already discovered x3, exit-liquidity trap (FDV/liq) x1
-  top: 责任 0.88 | ELONMAS 0.79 | Pepemas 0.74 | GRINCH 0.74 | SKYNET 0.71
-  tick bar 0.71 (top 10% of 13, floor 0.45)
+  99 raw candidates across 5 chains, 147 headlines/posts
+  7 passed gates | rejected: liquidity too thin x57, no h1 volume x27, too old x6, sell pressure x1, already discovered x1
+  top: DOUGH 0.47 | QBTC 0.43 | SINGULARITY 0.43 | PLEDGY 0.42 | Qavvi 0.40
+  tick bar 0.47 (top 10% of 7, floor 0.45)
   no entries this tick
-  shadow: tracking 42, closed 1 this tick (0 would have won)
+  shadow: tracking 43, closed 3 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
