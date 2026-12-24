@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-23T23:48:43+00:00`
+Updated `2026-12-24T00:00:43+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-23T23:48:43+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16445 |
+| Ticks run | 16456 |
 
 ## Open positions
 
@@ -64,42 +64,42 @@ _refit on 2818 observations (2681 shadow, 137 real), 832 winners (30% base rate)
 
 ## Last run log
 ```
-  tick bar 0.58 (top 10% of 4, floor 0.45)
+  tick bar 0.59 (top 10% of 4, floor 0.45)
   no entries this tick
-  shadow: tracking 42, closed 0 this tick (0 would have won)
+  shadow: tracking 40, closed 2 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
   entries blocked: KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 done. equity $315.19 (-36.96% since start)
-tick #16435  equity $315.19  cash $315.19  open 0
+tick #16446  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 10 min)
-tick #16436  equity $315.19  cash $315.19  open 0
+tick #16447  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 9 min)
-tick #16437  equity $315.19  cash $315.19  open 0
+tick #16448  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 8 min)
-tick #16438  equity $315.19  cash $315.19  open 0
+tick #16449  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 7 min)
-tick #16439  equity $315.19  cash $315.19  open 0
+tick #16450  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 6 min)
-tick #16440  equity $315.19  cash $315.19  open 0
+tick #16451  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 5 min)
-tick #16441  equity $315.19  cash $315.19  open 0
+tick #16452  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 4 min)
-tick #16442  equity $315.19  cash $315.19  open 0
+tick #16453  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 3 min)
-tick #16443  equity $315.19  cash $315.19  open 0
+tick #16454  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 2 min)
-tick #16444  equity $315.19  cash $315.19  open 0
+tick #16455  equity $315.19  cash $315.19  open 0
 exits-only pass. equity $315.19 (next scan in 1 min)
-tick #16445  equity $315.19  cash $315.19  open 0
+tick #16456  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  107 raw candidates across 8 chains, 147 headlines/posts
-  4 passed gates | rejected: liquidity too thin x64, no h1 volume x32, already discovered x5, too old x1, unknown age x1
-  top: ZFI 0.59 | PLEDGY 0.50 | SINGULARITY 0.48 | GRINCH 0.38
-  tick bar 0.59 (top 10% of 4, floor 0.45)
+  104 raw candidates across 7 chains, 147 headlines/posts
+  3 passed gates | rejected: liquidity too thin x63, no h1 volume x32, already discovered x5, too old x1
+  top: ZFI 0.60 | PLEDGY 0.53 | GRINCH 0.40
+  tick bar 0.60 (top 10% of 3, floor 0.45)
   no entries this tick
-  shadow: tracking 40, closed 2 this tick (0 would have won)
+  shadow: tracking 40, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
