@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-25T20:01:41+00:00`
+Updated `2026-12-25T22:44:55+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-25T20:01:41+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16795 |
+| Ticks run | 16796 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v230)
+## Learned weights (v231)
 
-_refit on 2872 observations (2735 shadow, 137 real), 854 winners (30% base rate)_
+_refit on 2887 observations (2750 shadow, 137 real), 859 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.139 |
-| turnover | +0.122 |
-| liq_quality | +0.121 |
-| buy_pressure | +0.076 |
+| txn_depth | +0.140 |
+| turnover | +0.121 |
+| liq_quality | +0.120 |
+| buy_pressure | +0.077 |
 | momentum_accel | +0.049 |
-| age_sweet | +0.042 |
-| buzz | +0.042 |
-| not_vertical | -0.033 |
-| dip_in_uptrend | +0.023 |
-| fdv_sanity | +0.008 |
-| socials | +0.007 |
+| age_sweet | +0.043 |
+| buzz | +0.041 |
+| not_vertical | -0.032 |
+| dip_in_uptrend | +0.022 |
+| fdv_sanity | +0.011 |
+| socials | +0.006 |
 | paid_boost | +0.002 |
 
 ## Last run log
 ```
-tick #16795  equity $315.19  cash $315.19  open 0
+tick #16796  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  75 raw candidates across 5 chains, 146 headlines/posts
-  3 passed gates | rejected: liquidity too thin x47, no h1 volume x17, already discovered x4, too new (bot war) x3, too old x1
-  top: MEMEMAS 0.45 | ZECT 0.44 | wobbles 0.35
-  tick bar 0.45 (top 10% of 3, floor 0.45)
+  100 raw candidates across 7 chains, 146 headlines/posts
+  8 passed gates | rejected: liquidity too thin x57, no h1 volume x23, too old x5, too new (bot war) x3, already discovered x3
+  top: PEPIUS 0.71 | RIZOMAS 0.67 | 2027 0.65 | ASTERMAS 0.63 | 币安不打羊 0.58
+  tick bar 0.71 (top 10% of 8, floor 0.45)
   no entries this tick
-  shadow: tracking 25, closed 3 this tick (0 would have won)
+  shadow: tracking 27, closed 4 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
