@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-25T11:33:53+00:00`
+Updated `2026-12-25T13:31:53+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-25T11:33:53+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 16748 |
+| Ticks run | 16749 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v229)
+## Learned weights (v230)
 
-_refit on 2855 observations (2718 shadow, 137 real), 848 winners (30% base rate)_
+_refit on 2872 observations (2735 shadow, 137 real), 854 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.136 |
-| liq_quality | +0.123 |
-| turnover | +0.120 |
-| buy_pressure | +0.077 |
-| momentum_accel | +0.048 |
+| txn_depth | +0.139 |
+| turnover | +0.122 |
+| liq_quality | +0.121 |
+| buy_pressure | +0.076 |
+| momentum_accel | +0.049 |
 | age_sweet | +0.042 |
-| buzz | +0.040 |
-| not_vertical | -0.036 |
-| dip_in_uptrend | +0.026 |
-| fdv_sanity | +0.010 |
-| socials | +0.005 |
-| paid_boost | +0.001 |
+| buzz | +0.042 |
+| not_vertical | -0.033 |
+| dip_in_uptrend | +0.023 |
+| fdv_sanity | +0.008 |
+| socials | +0.007 |
+| paid_boost | +0.002 |
 
 ## Last run log
 ```
-tick #16748  equity $315.19  cash $315.19  open 0
+tick #16749  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  98 raw candidates across 5 chains, 146 headlines/posts
-  5 passed gates | rejected: liquidity too thin x72, no h1 volume x18, too old x2, unknown age x1
-  top: HELP 0.67 | DSI 0.59 | RACCT 0.55 | ZECT 0.54 | KEKMAS 0.42
-  tick bar 0.67 (top 10% of 5, floor 0.45)
+  80 raw candidates across 6 chains, 146 headlines/posts
+  5 passed gates | rejected: liquidity too thin x45, no h1 volume x22, too old x6, already discovered x2
+  top: ZECT 0.61 | HELP 0.60 | DSI 0.60 | KEKMAS 0.46 | Qavvi 0.34
+  tick bar 0.61 (top 10% of 5, floor 0.45)
   no entries this tick
-  shadow: tracking 34, closed 0 this tick (0 would have won)
+  shadow: tracking 32, closed 3 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
