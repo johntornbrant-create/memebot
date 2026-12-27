@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-27T18:51:36+00:00`
+Updated `2026-12-27T22:05:39+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-27T18:51:36+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 17834 |
+| Ticks run | 17835 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v235)
+## Learned weights (v236)
 
-_refit on 2935 observations (2798 shadow, 137 real), 875 winners (30% base rate)_
+_refit on 2946 observations (2809 shadow, 137 real), 877 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.145 |
-| liq_quality | +0.116 |
-| turnover | +0.116 |
-| buy_pressure | +0.074 |
+| txn_depth | +0.146 |
+| liq_quality | +0.118 |
+| turnover | +0.117 |
+| buy_pressure | +0.073 |
 | momentum_accel | +0.048 |
-| buzz | +0.047 |
-| age_sweet | +0.046 |
+| buzz | +0.046 |
+| age_sweet | +0.044 |
 | not_vertical | -0.034 |
 | dip_in_uptrend | +0.025 |
 | fdv_sanity | +0.011 |
-| socials | +0.004 |
-| paid_boost | +0.003 |
+| paid_boost | +0.004 |
+| socials | +0.003 |
 
 ## Last run log
 ```
-tick #17834  equity $315.19  cash $315.19  open 0
+tick #17835  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  100 raw candidates across 5 chains, 146 headlines/posts
-  3 passed gates | rejected: liquidity too thin x73, no h1 volume x24
-  top: POPCZ 0.46 | PERC 0.36 | minecat 0.27
-  tick bar 0.46 (top 10% of 3, floor 0.45)
+  75 raw candidates across 6 chains, 146 headlines/posts
+  2 passed gates | rejected: liquidity too thin x51, no h1 volume x20, already discovered x2
+  top: POPCZ 0.51 | RUSHPAD 0.32
+  tick bar 0.51 (top 10% of 2, floor 0.45)
   no entries this tick
-  shadow: tracking 32, closed 4 this tick (1 would have won)
+  shadow: tracking 27, closed 7 this tick (5 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
