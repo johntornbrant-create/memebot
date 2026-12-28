@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-28T03:55:48+00:00`
+Updated `2026-12-28T05:59:06+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-28T03:55:48+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 18056 |
+| Ticks run | 18057 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v236)
+## Learned weights (v237)
 
-_refit on 2946 observations (2809 shadow, 137 real), 877 winners (30% base rate)_
+_refit on 2961 observations (2824 shadow, 137 real), 883 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
 | txn_depth | +0.146 |
-| liq_quality | +0.118 |
-| turnover | +0.117 |
-| buy_pressure | +0.073 |
-| momentum_accel | +0.048 |
+| turnover | +0.118 |
+| liq_quality | +0.117 |
+| buy_pressure | +0.075 |
+| momentum_accel | +0.047 |
 | buzz | +0.046 |
 | age_sweet | +0.044 |
 | not_vertical | -0.034 |
 | dip_in_uptrend | +0.025 |
-| fdv_sanity | +0.011 |
-| paid_boost | +0.004 |
-| socials | +0.003 |
+| fdv_sanity | +0.013 |
+| paid_boost | +0.003 |
+| socials | +0.002 |
 
 ## Last run log
 ```
-tick #18056  equity $315.19  cash $315.19  open 0
+tick #18057  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  79 raw candidates across 6 chains, 146 headlines/posts
-  3 passed gates | rejected: liquidity too thin x43, no h1 volume x21, too new (bot war) x5, too old x4, unknown age x2
-  top: BONNIE 0.58 | CLAVICULAR 0.55 | RUSHMINE 0.43
-  tick bar 0.58 (top 10% of 3, floor 0.45)
+  93 raw candidates across 6 chains, 146 headlines/posts
+  5 passed gates | rejected: liquidity too thin x42, no h1 volume x37, already discovered x4, too old x2, too new (bot war) x2
+  top: PCT 0.49 | TAOTAO 0.48 | CLAVICULAR 0.43 | RUSHMINE 0.41 | 2027 0.32
+  tick bar 0.49 (top 10% of 5, floor 0.45)
   no entries this tick
-  shadow: tracking 29, closed 2 this tick (0 would have won)
+  shadow: tracking 30, closed 2 this tick (2 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
