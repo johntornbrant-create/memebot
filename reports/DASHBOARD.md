@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-28T11:49:19+00:00`
+Updated `2026-12-28T16:17:48+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-28T11:49:19+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 18262 |
+| Ticks run | 18263 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v237)
+## Learned weights (v238)
 
-_refit on 2961 observations (2824 shadow, 137 real), 883 winners (30% base rate)_
+_refit on 2965 observations (2828 shadow, 137 real), 886 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.146 |
-| turnover | +0.118 |
-| liq_quality | +0.117 |
+| txn_depth | +0.147 |
+| turnover | +0.117 |
+| liq_quality | +0.115 |
 | buy_pressure | +0.075 |
-| momentum_accel | +0.047 |
-| buzz | +0.046 |
-| age_sweet | +0.044 |
-| not_vertical | -0.034 |
-| dip_in_uptrend | +0.025 |
-| fdv_sanity | +0.013 |
-| paid_boost | +0.003 |
-| socials | +0.002 |
+| momentum_accel | +0.046 |
+| age_sweet | +0.046 |
+| buzz | +0.044 |
+| not_vertical | -0.035 |
+| dip_in_uptrend | +0.024 |
+| fdv_sanity | +0.014 |
+| paid_boost | +0.002 |
+| socials | +0.001 |
 
 ## Last run log
 ```
-tick #18262  equity $315.19  cash $315.19  open 0
+tick #18263  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  118 raw candidates across 6 chains, 146 headlines/posts
-  6 passed gates | rejected: liquidity too thin x79, no h1 volume x31, too new (bot war) x1, already discovered x1
-  top: 古巴 0.80 | POPCZ 0.61 | PCT 0.57 | 2027 0.55 | CLAVICULAR 0.49
-  tick bar 0.69 (top 10% of 6, floor 0.45)
+  92 raw candidates across 7 chains, 146 headlines/posts
+  4 passed gates | rejected: liquidity too thin x72, no h1 volume x14, too new (bot war) x1, too old x1
+  top: PCT 0.72 | 2027 0.68 | PACKS 0.51 | SI 0.39
+  tick bar 0.69 (top 10% of 4, floor 0.45)
   no entries this tick
-  shadow: tracking 31, closed 2 this tick (1 would have won)
+  shadow: tracking 25, closed 8 this tick (5 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
