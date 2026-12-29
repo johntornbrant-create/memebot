@@ -24,7 +24,7 @@
   "taken": false,
   "peak": 2.800573888091822,
   "trough": -0.2944763271162123,
-  "last": 0.0005178
+  "last": 0.000496
  },
  "bsc:0xE729794D37f4A41DCE977611C1c3A664Bd9c7777": {
   "t0": "2026-12-28T05:59:04+00:00",
@@ -76,9 +76,9 @@
   },
   "score": 0.3236,
   "taken": false,
-  "peak": 2.307073416024137,
+  "peak": 2.399262487428763,
   "trough": -0.4160241367750587,
-  "last": 0.0009865
+  "last": 0.001014
  },
  "solana:7Vbjs5wc7TGno3hYEEuRgsQXovpHc8CsqnCM9BB1stSS": {
   "t0": "2026-12-28T06:10:52+00:00",
@@ -105,7 +105,7 @@
   "taken": false,
   "peak": 0.02511415525114158,
   "trough": -0.9284817351598174,
-  "last": 1.669e-05
+  "last": 1.689e-05
  },
  "bsc:0xCa520000000000000000002369A2fb014f367777": {
   "t0": "2026-12-28T09:34:59+00:00",
@@ -132,7 +132,7 @@
   "taken": false,
   "peak": 0.04013452914798199,
   "trough": -0.5446188340807174,
-  "last": 0.0002167
+  "last": 0.0002361
  },
  "bsc:0x21ecFa0530cF188a5c72a0799E74144AaeeB7777": {
   "t0": "2026-12-28T11:49:18+00:00",
@@ -159,7 +159,7 @@
   "taken": false,
   "peak": 0.17170418006430865,
   "trough": -0.9982109324758842,
-  "last": 2.993e-06
+  "last": 3.003e-06
  },
  "bsc:0x98C1fC3Ec09ff4a1f68EB27b1d5ecca101d47777": {
   "t0": "2026-12-28T16:17:47+00:00",
@@ -240,7 +240,7 @@
   "taken": false,
   "peak": 0.09999999999999987,
   "trough": -0.9939929824561403,
-  "last": 1.885e-06
+  "last": 2.112e-06
  },
  "solana:Atx11QcfwoApAnSfrTRyXX7th8oe9aiLSoEYHz9Lpump": {
   "t0": "2026-12-28T17:29:31+00:00",
@@ -319,9 +319,9 @@
   },
   "score": 0.888,
   "taken": false,
-  "peak": 2.082217090069284,
+  "peak": 2.5926096997690533,
   "trough": 0.0,
-  "last": 0.0006316
+  "last": 0.0007778
  },
  "solana:6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
   "t0": "2026-12-28T19:05:32+00:00",
@@ -348,7 +348,7 @@
   "taken": false,
   "peak": 0.5728314238952539,
   "trough": -0.2442716857610474,
-  "last": 0.0001847
+  "last": 0.0001915
  },
  "solana:Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": {
   "t0": "2026-12-28T19:05:32+00:00",
@@ -375,7 +375,7 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.43888101983002825,
-  "last": 8.187e-05
+  "last": 9.571e-05
  },
  "solana:4M5WLqzWPMmRvn6P7wv765qwiN7RocEyY1Rc9Ka9pump": {
   "t0": "2026-12-28T19:17:35+00:00",
@@ -456,7 +456,7 @@
   "taken": false,
   "peak": 3.059479553903347,
   "trough": 0.0,
-  "last": 0.001092
+  "last": 0.0007561
  },
  "ethereum:0x30a61E0e609ACD200A539f3f91B18A3A02F1Fa4D": {
   "t0": "2026-12-29T01:45:55+00:00",
@@ -482,8 +482,8 @@
   "score": 0.8472,
   "taken": false,
   "peak": 0.3073868149324861,
-  "trough": 0.0,
-  "last": 0.0001646
+  "trough": -0.07625099285146941,
+  "last": 0.0001163
  },
  "solana:CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": {
   "t0": "2026-12-29T01:45:55+00:00",
@@ -510,6 +510,87 @@
   "taken": false,
   "peak": 0.0,
   "trough": -0.23030757689422343,
-  "last": 0.0001026
+  "last": 0.0001219
+ },
+ "ethereum:0x33b3FF8C814ecb2dBF8F2cE876c4d96a2E6057FC": {
+  "t0": "2026-12-29T02:09:44+00:00",
+  "symbol": "PEPIUS",
+  "chain": "ethereum",
+  "address": "0x33b3FF8C814ecb2dBF8F2cE876c4d96a2E6057FC",
+  "price0": 0.001906,
+  "liq0": 107799.21,
+  "features": {
+   "liq_quality": 0.9665,
+   "turnover": 0.5976,
+   "buy_pressure": 0.6695,
+   "momentum_accel": 0.5289,
+   "not_vertical": 1.0,
+   "age_sweet": 0.6533,
+   "socials": 0.0,
+   "fdv_sanity": 0.7181,
+   "txn_depth": 0.7334,
+   "dip_in_uptrend": 1.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.7814,
+  "taken": false,
+  "peak": 0.0,
+  "trough": -0.01206715634837352,
+  "last": 0.001883
+ },
+ "ethereum:0x708B49FD9f1A42A2ab934629506ed54bF8Bf8Bba": {
+  "t0": "2026-12-29T02:09:44+00:00",
+  "symbol": "WW3",
+  "chain": "ethereum",
+  "address": "0x708B49FD9f1A42A2ab934629506ed54bF8Bf8Bba",
+  "price0": 0.002412,
+  "liq0": 121449.31,
+  "features": {
+   "liq_quality": 0.9862,
+   "turnover": 0.8384,
+   "buy_pressure": 0.9113,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.7892,
+   "socials": 0.0,
+   "fdv_sanity": 0.6697,
+   "txn_depth": 0.5102,
+   "dip_in_uptrend": 0.0,
+   "buzz": 0.6667,
+   "paid_boost": 0.0
+  },
+  "score": 0.7771,
+  "taken": false,
+  "peak": 0.06840796019900486,
+  "trough": 0.0,
+  "last": 0.002577
+ },
+ "ethereum:0x527466A950b89585A3CdE35f79b01a29312fB9fF": {
+  "t0": "2026-12-29T02:09:44+00:00",
+  "symbol": "PEPEX",
+  "chain": "ethereum",
+  "address": "0x527466A950b89585A3CdE35f79b01a29312fB9fF",
+  "price0": 0.002339,
+  "liq0": 119573.49,
+  "features": {
+   "liq_quality": 0.9841,
+   "turnover": 0.3538,
+   "buy_pressure": 0.7072,
+   "momentum_accel": 0.1239,
+   "not_vertical": 1.0,
+   "age_sweet": 0.1894,
+   "socials": 0.0,
+   "fdv_sanity": 0.6767,
+   "txn_depth": 0.8591,
+   "dip_in_uptrend": 0.0,
+   "buzz": 0.0,
+   "paid_boost": 0.0
+  },
+  "score": 0.6371,
+  "taken": false,
+  "peak": 0.0,
+  "trough": -0.020094057289439804,
+  "last": 0.002292
  }
 }
