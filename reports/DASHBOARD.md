@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-29T20:44:52+00:00`
+Updated `2026-12-29T23:26:13+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-29T20:44:52+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 18765 |
+| Ticks run | 18766 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v240)
+## Learned weights (v241)
 
-_refit on 2995 observations (2858 shadow, 137 real), 901 winners (30% base rate)_
+_refit on 3006 observations (2869 shadow, 137 real), 905 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.144 |
-| liq_quality | +0.116 |
-| turnover | +0.114 |
-| buy_pressure | +0.076 |
-| age_sweet | +0.053 |
-| momentum_accel | +0.044 |
-| buzz | +0.041 |
-| not_vertical | -0.036 |
-| dip_in_uptrend | +0.029 |
-| fdv_sanity | +0.015 |
-| socials | -0.001 |
-| paid_boost | -0.000 |
+| txn_depth | +0.142 |
+| liq_quality | +0.115 |
+| turnover | +0.113 |
+| buy_pressure | +0.077 |
+| age_sweet | +0.054 |
+| momentum_accel | +0.045 |
+| buzz | +0.037 |
+| not_vertical | -0.035 |
+| dip_in_uptrend | +0.030 |
+| fdv_sanity | +0.016 |
+| socials | -0.002 |
+| paid_boost | -0.001 |
 
 ## Last run log
 ```
-tick #18765  equity $315.19  cash $315.19  open 0
+tick #18766  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  90 raw candidates across 7 chains, 147 headlines/posts
-  5 passed gates | rejected: liquidity too thin x43, no h1 volume x30, too old x7, already discovered x5
-  top: 善绵绵 0.74 | WOFL 0.51 | MEME2027 0.43 | PCT 0.39 | GEN 0.29
-  tick bar 0.68 (top 10% of 5, floor 0.45)
+  124 raw candidates across 7 chains, 147 headlines/posts
+  8 passed gates | rejected: liquidity too thin x62, no h1 volume x37, too new (bot war) x6, already discovered x6, too old x5
+  top: PEPIUS 0.78 | PEPE2027 0.77 | WW3 0.73 | 2027 0.72 | 2027 0.52
+  tick bar 0.67 (top 10% of 8, floor 0.45)
   no entries this tick
-  shadow: tracking 22, closed 6 this tick (3 would have won)
+  shadow: tracking 26, closed 1 this tick (1 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
