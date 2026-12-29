@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-29T10:56:32+00:00`
+Updated `2026-12-29T14:54:43+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-29T10:56:32+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 18565 |
+| Ticks run | 18566 |
 
 ## Open positions
 
@@ -43,33 +43,33 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v239)
+## Learned weights (v240)
 
-_refit on 2980 observations (2843 shadow, 137 real), 895 winners (30% base rate)_
+_refit on 2995 observations (2858 shadow, 137 real), 901 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.146 |
-| liq_quality | +0.117 |
-| turnover | +0.115 |
-| buy_pressure | +0.074 |
-| age_sweet | +0.050 |
-| momentum_accel | +0.045 |
-| buzz | +0.042 |
-| not_vertical | -0.034 |
-| dip_in_uptrend | +0.028 |
+| txn_depth | +0.144 |
+| liq_quality | +0.116 |
+| turnover | +0.114 |
+| buy_pressure | +0.076 |
+| age_sweet | +0.053 |
+| momentum_accel | +0.044 |
+| buzz | +0.041 |
+| not_vertical | -0.036 |
+| dip_in_uptrend | +0.029 |
 | fdv_sanity | +0.015 |
-| socials | -0.002 |
-| paid_boost | -0.002 |
+| socials | -0.001 |
+| paid_boost | -0.000 |
 
 ## Last run log
 ```
-tick #18565  equity $315.19  cash $315.19  open 0
+tick #18566  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  109 raw candidates across 6 chains, 146 headlines/posts
-  5 passed gates | rejected: liquidity too thin x88, no h1 volume x13, too old x3
-  top: SI 0.61 | QUANT 0.57 | CASTELLA 0.57 | FIDEL 0.40 | PCT 0.27
-  tick bar 0.61 (top 10% of 5, floor 0.45)
+  76 raw candidates across 7 chains, 146 headlines/posts
+  3 passed gates | rejected: liquidity too thin x59, no h1 volume x12, too old x2
+  top: WOFL 0.60 | QUANT 0.56 | PCT 0.28
+  tick bar 0.60 (top 10% of 3, floor 0.45)
   no entries this tick
   shadow: tracking 24, closed 1 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
