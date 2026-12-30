@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-30T12:58:47+00:00`
+Updated `2026-12-30T14:03:42+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-30T12:58:47+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 19407 |
+| Ticks run | 19408 |
 
 ## Open positions
 
@@ -43,33 +43,33 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v241)
+## Learned weights (v242)
 
-_refit on 3006 observations (2869 shadow, 137 real), 905 winners (30% base rate)_
+_refit on 3019 observations (2882 shadow, 137 real), 911 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.142 |
-| liq_quality | +0.115 |
-| turnover | +0.113 |
+| txn_depth | +0.141 |
+| liq_quality | +0.118 |
+| turnover | +0.111 |
 | buy_pressure | +0.077 |
-| age_sweet | +0.054 |
-| momentum_accel | +0.045 |
-| buzz | +0.037 |
-| not_vertical | -0.035 |
-| dip_in_uptrend | +0.030 |
+| age_sweet | +0.053 |
+| momentum_accel | +0.044 |
+| buzz | +0.038 |
+| not_vertical | -0.033 |
+| dip_in_uptrend | +0.029 |
 | fdv_sanity | +0.016 |
-| socials | -0.002 |
+| socials | -0.005 |
 | paid_boost | -0.001 |
 
 ## Last run log
 ```
-tick #19407  equity $315.19  cash $315.19  open 0
+tick #19408  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  98 raw candidates across 5 chains, 145 headlines/posts
-  2 passed gates | rejected: liquidity too thin x63, no h1 volume x28, too new (bot war) x3, unknown age x1, too old x1
-  top: Claudinator 0.55 | WOFL 0.29
-  tick bar 0.55 (top 10% of 2, floor 0.45)
+  87 raw candidates across 5 chains, 145 headlines/posts
+  2 passed gates | rejected: liquidity too thin x63, no h1 volume x13, already discovered x4, too new (bot war) x2, sell pressure x1
+  top: Claudinator 0.43 | QUINNIE 0.38
+  tick bar 0.45 (top 10% of 2, floor 0.45)
   no entries this tick
   shadow: tracking 32, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
