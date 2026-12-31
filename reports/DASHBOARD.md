@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2026-12-31T21:51:59+00:00`
+Updated `2026-12-31T23:27:15+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2026-12-31T21:51:59+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 20005 |
+| Ticks run | 20006 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v244)
+## Learned weights (v245)
 
-_refit on 3051 observations (2914 shadow, 137 real), 922 winners (30% base rate)_
+_refit on 3057 observations (2920 shadow, 137 real), 924 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.140 |
-| liq_quality | +0.118 |
+| txn_depth | +0.139 |
+| liq_quality | +0.117 |
 | turnover | +0.109 |
-| buy_pressure | +0.076 |
-| age_sweet | +0.054 |
+| buy_pressure | +0.075 |
+| age_sweet | +0.055 |
 | momentum_accel | +0.045 |
 | buzz | +0.037 |
 | not_vertical | -0.030 |
 | dip_in_uptrend | +0.028 |
-| fdv_sanity | +0.016 |
+| fdv_sanity | +0.015 |
 | paid_boost | -0.005 |
-| socials | -0.005 |
+| socials | -0.004 |
 
 ## Last run log
 ```
-tick #20005  equity $315.19  cash $315.19  open 0
+tick #20006  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  73 raw candidates across 6 chains, 143 headlines/posts
-  1 passed gates | rejected: liquidity too thin x53, no h1 volume x19
-  top: Optimi 0.25
-  tick bar 0.45 (top 10% of 1, floor 0.45)
+  58 raw candidates across 4 chains, 110 headlines/posts
+  1 passed gates | rejected: liquidity too thin x47, no h1 volume x9, already discovered x1
+  top: RUNED 0.47
+  tick bar 0.47 (top 10% of 1, floor 0.45)
   no entries this tick
-  shadow: tracking 17, closed 0 this tick (0 would have won)
+  shadow: tracking 18, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
