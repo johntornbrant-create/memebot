@@ -50,8 +50,8 @@
   "score": 0.4469,
   "taken": false,
   "peak": 0.2896022330774599,
-  "trough": -0.39979064898813677,
-  "last": 0.0008601
+  "trough": -0.40509420795533846,
+  "last": 0.0008525
  },
  "solana:6M88dZGF3aKeLAoW4THsSB8aSQkq2kT121bA6dnSpump": {
   "t0": "2026-12-31T06:24:41+00:00",
@@ -77,7 +77,7 @@
   "score": 0.4902,
   "taken": false,
   "peak": 0.0,
-  "trough": -0.9647526041666666,
+  "trough": -0.9530729166666667,
   "last": 7.208e-06
  },
  "solana:6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump": {
@@ -105,7 +105,7 @@
   "taken": false,
   "peak": 2.8777016341591986,
   "trough": -0.28096995255666835,
-  "last": 0.0001547
+  "last": 0.0001566
  },
  "solana:6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump": {
   "t0": "2026-12-31T14:20:51+00:00",
@@ -132,7 +132,7 @@
   "taken": false,
   "peak": 0.12749864937871425,
   "trough": -0.8260940032414911,
-  "last": 4.066e-05
+  "last": 3.946e-05
  },
  "solana:EsFhxXxbuvWbNUVbhmdXkCfVXV9n69ULfrHVBmiPCMmE": {
   "t0": "2026-12-31T14:20:51+00:00",
@@ -159,7 +159,7 @@
   "taken": false,
   "peak": 2.5413427561837456,
   "trough": 0.0,
-  "last": 0.0001654
+  "last": 0.0001644
  },
  "bsc:0x06e6C4E7b127608462955A4a5e233543f2317777": {
   "t0": "2026-12-31T14:44:39+00:00",
@@ -186,7 +186,7 @@
   "taken": false,
   "peak": 3.5367445778058535,
   "trough": 0.0,
-  "last": 0.0004216
+  "last": 0.0004196
  },
  "solana:5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
   "t0": "2026-12-31T15:56:39+00:00",
@@ -213,7 +213,7 @@
   "taken": false,
   "peak": 4.070952092177078,
   "trough": -0.04972710733778052,
-  "last": 0.0004988
+  "last": 0.0004947
  },
  "solana:DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg": {
   "t0": "2026-12-31T21:51:58+00:00",
@@ -239,8 +239,8 @@
   "score": 0.2535,
   "taken": false,
   "peak": 0.11272475795297354,
-  "trough": -0.6337021668971876,
-  "last": 4.035e-05
+  "trough": -0.5053019824804057,
+  "last": 4.312e-05
  },
  "bsc:0x50644C40AB0b92323e77adCB3381c66f9AF77777": {
   "t0": "2026-12-31T23:27:14+00:00",
@@ -266,8 +266,8 @@
   "score": 0.4672,
   "taken": false,
   "peak": 0.17125906394199064,
-  "trough": -0.6429795649307843,
-  "last": 2.842e-05
+  "trough": -0.6259723137771918,
+  "last": 2.837e-05
  },
  "solana:9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump": {
   "t0": "2026-12-31T23:51:04+00:00",
@@ -294,60 +294,60 @@
   "taken": false,
   "peak": 0.8513795501970784,
   "trough": -0.029677718525388475,
-  "last": 0.0005918
+  "last": 0.0005988
+ },
+ "solana:GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump": {
+  "t0": "2027-01-01T05:16:41+00:00",
+  "symbol": "AGENT4",
+  "chain": "solana",
+  "address": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
+  "price0": 0.0001719,
+  "liq0": 26766.28,
+  "features": {
+   "liq_quality": 0.3961,
+   "turnover": 0.2632,
+   "buy_pressure": 0.2734,
+   "momentum_accel": 1.0,
+   "not_vertical": 0.0,
+   "age_sweet": 0.3681,
+   "socials": 0.65,
+   "fdv_sanity": 0.9683,
+   "txn_depth": 0.1454,
+   "dip_in_uptrend": 0.5,
+   "buzz": 0.1667,
+   "paid_boost": 0.0
+  },
+  "score": 0.3878,
+  "taken": false,
+  "peak": 0.0,
+  "trough": -0.11867364746945908,
+  "last": 0.0001515
  },
  "solana:no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump": {
-  "t0": "2027-01-01T04:26:22+00:00",
+  "t0": "2027-01-01T05:16:41+00:00",
   "symbol": "free",
   "chain": "solana",
   "address": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
-  "price0": 0.0004547,
-  "liq0": 48102.08,
+  "price0": 0.0004068,
+  "liq0": 45247.79,
   "features": {
-   "liq_quality": 0.6681,
-   "turnover": 0.1034,
-   "buy_pressure": 0.1177,
-   "momentum_accel": 1.0,
-   "not_vertical": 0.0,
-   "age_sweet": 0.6823,
-   "socials": 0.65,
-   "fdv_sanity": 0.901,
-   "txn_depth": 0.3354,
-   "dip_in_uptrend": 0.5,
+   "liq_quality": 0.639,
+   "turnover": 0.1155,
+   "buy_pressure": 0.2149,
+   "momentum_accel": 0.0,
+   "not_vertical": 1.0,
+   "age_sweet": 0.8384,
+   "socials": 0.45,
+   "fdv_sanity": 0.9113,
+   "txn_depth": 0.3527,
+   "dip_in_uptrend": 0.0,
    "buzz": 0.3333,
    "paid_boost": 0.0
   },
-  "score": 0.5111,
+  "score": 0.3421,
   "taken": false,
-  "peak": 0.0,
-  "trough": -0.18385748845392558,
-  "last": 0.0004009
- },
- "solana:8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump": {
-  "t0": "2027-01-01T04:50:25+00:00",
-  "symbol": "Mogwarts",
-  "chain": "solana",
-  "address": "8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump",
-  "price0": 0.0001527,
-  "liq0": 25461.74,
-  "features": {
-   "liq_quality": 0.3751,
-   "turnover": 0.0215,
-   "buy_pressure": 0.1264,
-   "momentum_accel": 1.0,
-   "not_vertical": 0.1813,
-   "age_sweet": 0.3291,
-   "socials": 0.45,
-   "fdv_sanity": 0.9778,
-   "txn_depth": 0.2068,
-   "dip_in_uptrend": 1.0,
-   "buzz": 0.0,
-   "paid_boost": 0.0
-  },
-  "score": 0.3216,
-  "taken": false,
-  "peak": 0.09102815979043877,
-  "trough": -0.2750491159135561,
-  "last": 0.0001107
+  "peak": 0.042035398230088505,
+  "trough": 0.0,
+  "last": 0.0004239
  }
 }
