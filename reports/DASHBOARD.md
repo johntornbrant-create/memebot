@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2027-01-01T12:22:29+00:00`
+Updated `2027-01-01T18:11:44+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2027-01-01T12:22:29+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 20364 |
+| Ticks run | 20365 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v245)
+## Learned weights (v246)
 
-_refit on 3057 observations (2920 shadow, 137 real), 924 winners (30% base rate)_
+_refit on 3069 observations (2932 shadow, 137 real), 926 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
 | txn_depth | +0.139 |
-| liq_quality | +0.117 |
-| turnover | +0.109 |
-| buy_pressure | +0.075 |
-| age_sweet | +0.055 |
+| liq_quality | +0.116 |
+| turnover | +0.108 |
+| buy_pressure | +0.076 |
+| age_sweet | +0.054 |
 | momentum_accel | +0.045 |
 | buzz | +0.037 |
 | not_vertical | -0.030 |
-| dip_in_uptrend | +0.028 |
-| fdv_sanity | +0.015 |
+| dip_in_uptrend | +0.027 |
+| fdv_sanity | +0.016 |
 | paid_boost | -0.005 |
-| socials | -0.004 |
+| socials | -0.005 |
 
 ## Last run log
 ```
-tick #20364  equity $315.19  cash $315.19  open 0
+tick #20365  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  87 raw candidates across 3 chains, 143 headlines/posts
-  5 passed gates | rejected: liquidity too thin x55, no h1 volume x23, too old x3, already discovered x1
-  top: SIR 0.57 | SAM 0.53 | AINN 0.44 | FARTYBIRD 0.40 | $LEANBOY 0.38
-  tick bar 0.57 (top 10% of 5, floor 0.45)
+  95 raw candidates across 6 chains, 143 headlines/posts
+  1 passed gates | rejected: liquidity too thin x81, no h1 volume x12, sell pressure x1
+  top: LFB 0.64
+  tick bar 0.64 (top 10% of 1, floor 0.45)
   no entries this tick
-  shadow: tracking 16, closed 0 this tick (0 would have won)
+  shadow: tracking 13, closed 4 this tick (3 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
