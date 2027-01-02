@@ -1,7 +1,7 @@
 # MEMEBOT — paper trading dashboard
 
 _Fake money. No broker, no keys, no real orders._  
-Updated `2027-01-02T01:35:12+00:00`
+Updated `2027-01-02T05:06:19+00:00`
 
 > 🛑 **HALTED** — KILL SWITCH: equity $315.19 below $325.00. Manual reset required.
 
@@ -17,7 +17,7 @@ Updated `2027-01-02T01:35:12+00:00`
 | Closed trades | 55 (5W / 50L, WR 9%) |
 | Profit factor | 0.33 |
 | Fees + slippage paid | $95.95 |
-| Ticks run | 20587 |
+| Ticks run | 20588 |
 
 ## Open positions
 
@@ -43,35 +43,35 @@ _flat_
 | WISHMAS | $-1.36 | -27% | 24.0h | time stop 24h, only -25% |
 | Trader | $-1.97 | -39% | 3.6h | stop loss -38% |
 
-## Learned weights (v246)
+## Learned weights (v247)
 
-_refit on 3069 observations (2932 shadow, 137 real), 926 winners (30% base rate)_
+_refit on 3076 observations (2939 shadow, 137 real), 930 winners (30% base rate)_
 
 | Feature | Weight |
 |---|---|
-| txn_depth | +0.139 |
-| liq_quality | +0.116 |
-| turnover | +0.108 |
-| buy_pressure | +0.076 |
-| age_sweet | +0.054 |
-| momentum_accel | +0.045 |
+| txn_depth | +0.138 |
+| liq_quality | +0.118 |
+| turnover | +0.110 |
+| buy_pressure | +0.074 |
+| age_sweet | +0.053 |
+| momentum_accel | +0.044 |
 | buzz | +0.037 |
-| not_vertical | -0.030 |
-| dip_in_uptrend | +0.027 |
+| not_vertical | -0.032 |
+| dip_in_uptrend | +0.028 |
 | fdv_sanity | +0.016 |
-| paid_boost | -0.005 |
-| socials | -0.005 |
+| paid_boost | -0.007 |
+| socials | -0.006 |
 
 ## Last run log
 ```
-tick #20587  equity $315.19  cash $315.19  open 0
+tick #20588  equity $315.19  cash $315.19  open 0
   scanning chains + news...
-  118 raw candidates across 6 chains, 143 headlines/posts
-  4 passed gates | rejected: liquidity too thin x83, no h1 volume x19, too old x8, already discovered x4
-  top: SX3 0.56 | LFB 0.49 | 三羊开泰 0.28 | WAR 0.25
-  tick bar 0.56 (top 10% of 4, floor 0.45)
+  133 raw candidates across 7 chains, 143 headlines/posts
+  3 passed gates | rejected: liquidity too thin x98, no h1 volume x29, too new (bot war) x1, already discovered x1, unknown age x1
+  top: SX3 0.36 | LiveWar 0.28 | Willow 0.21
+  tick bar 0.45 (top 10% of 3, floor 0.45)
   no entries this tick
-  shadow: tracking 19, closed 1 this tick (1 would have won)
+  shadow: tracking 21, closed 0 this tick (0 would have won)
     MISSED NI         peak +277296%  (scored 0.21)
     MISSED GTAX       peak +11365%  (scored 0.25)
     MISSED Cheese     peak +10756%  (scored 0.75)
